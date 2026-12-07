@@ -1,0 +1,9437 @@
+{
+  "source_sha256": "f5e6eb239ec40043d47d0c90fe87244d69ca16ae0ff4981b129126a48d266cea",
+  "totals": {
+    "source": 223826,
+    "active": 223461,
+    "regex_commented": 365,
+    "attributed": 8983
+  },
+  "categories": {
+    "0x0": {
+      "source": 1,
+      "active": 1,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "115": {
+      "source": 14,
+      "active": 14,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "1337x": {
+      "source": 10,
+      "active": 10,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "17zuoye": {
+      "source": 3,
+      "active": 3,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "18comic": {
+      "source": 52,
+      "active": 52,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "2ch": {
+      "source": 4,
+      "active": 4,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "2gis": {
+      "source": 14,
+      "active": 14,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "2kgames": {
+      "source": 6,
+      "active": 6,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "36kr": {
+      "source": 6,
+      "active": 6,
+      "regex_commented": 0,
+      "attributed": 1
+    },
+    "4399": {
+      "source": 63,
+      "active": 63,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "4chan": {
+      "source": 3,
+      "active": 3,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "4pda": {
+      "source": 1,
+      "active": 1,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "4plebs": {
+      "source": 2,
+      "active": 2,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "51job": {
+      "source": 5,
+      "active": 5,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "54647": {
+      "source": 4,
+      "active": 4,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "58tongcheng": {
+      "source": 47,
+      "active": 47,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "5ch": {
+      "source": 3,
+      "active": 3,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "6park": {
+      "source": 7,
+      "active": 7,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "7tv": {
+      "source": 2,
+      "active": 2,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "800best": {
+      "source": 29,
+      "active": 29,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "8btc": {
+      "source": 5,
+      "active": 5,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "928plus": {
+      "source": 2,
+      "active": 2,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "9news": {
+      "source": 14,
+      "active": 14,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "9to5": {
+      "source": 7,
+      "active": 7,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "aamgame": {
+      "source": 5,
+      "active": 5,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "abc": {
+      "source": 4,
+      "active": 4,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "abema": {
+      "source": 21,
+      "active": 21,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "accuweather": {
+      "source": 2,
+      "active": 2,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "acer": {
+      "source": 3,
+      "active": 3,
+      "regex_commented": 0,
+      "attributed": 1
+    },
+    "acfun": {
+      "source": 8,
+      "active": 8,
+      "regex_commented": 0,
+      "attributed": 1
+    },
+    "actalis": {
+      "source": 2,
+      "active": 2,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "activision": {
+      "source": 21,
+      "active": 21,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "activision-blizzard": {
+      "source": 52,
+      "active": 52,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "adblock": {
+      "source": 2,
+      "active": 2,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "adblockplus": {
+      "source": 1,
+      "active": 1,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "addthis": {
+      "source": 3,
+      "active": 3,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "addtoany": {
+      "source": 1,
+      "active": 1,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "adguard": {
+      "source": 19,
+      "active": 19,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "adidas": {
+      "source": 90,
+      "active": 90,
+      "regex_commented": 0,
+      "attributed": 3
+    },
+    "adjust": {
+      "source": 4,
+      "active": 4,
+      "regex_commented": 0,
+      "attributed": 4
+    },
+    "adobe": {
+      "source": 260,
+      "active": 260,
+      "regex_commented": 0,
+      "attributed": 5
+    },
+    "adobe-activation": {
+      "source": 134,
+      "active": 134,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "aerogard": {
+      "source": 3,
+      "active": 3,
+      "regex_commented": 0,
+      "attributed": 1
+    },
+    "afdian": {
+      "source": 4,
+      "active": 4,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "afp": {
+      "source": 2,
+      "active": 2,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "agilebits": {
+      "source": 15,
+      "active": 15,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "agora": {
+      "source": 5,
+      "active": 5,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "aiqicha": {
+      "source": 3,
+      "active": 3,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "airbnb": {
+      "source": 83,
+      "active": 83,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "airchina": {
+      "source": 40,
+      "active": 40,
+      "regex_commented": 0,
+      "attributed": 28
+    },
+    "airwick": {
+      "source": 40,
+      "active": 40,
+      "regex_commented": 0,
+      "attributed": 1
+    },
+    "aisiku": {
+      "source": 14,
+      "active": 14,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "aixcoder": {
+      "source": 2,
+      "active": 2,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "akamai": {
+      "source": 81,
+      "active": 81,
+      "regex_commented": 0,
+      "attributed": 12
+    },
+    "akiko": {
+      "source": 3,
+      "active": 3,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "alibaba": {
+      "source": 468,
+      "active": 468,
+      "regex_commented": 0,
+      "attributed": 132
+    },
+    "alibabacloud": {
+      "source": 13,
+      "active": 13,
+      "regex_commented": 0,
+      "attributed": 13
+    },
+    "aligames": {
+      "source": 5,
+      "active": 5,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "aliyun": {
+      "source": 89,
+      "active": 89,
+      "regex_commented": 0,
+      "attributed": 26
+    },
+    "aliyun-drive": {
+      "source": 6,
+      "active": 6,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "aljazeera": {
+      "source": 7,
+      "active": 7,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "alphabet": {
+      "source": 1091,
+      "active": 1089,
+      "regex_commented": 2,
+      "attributed": 189
+    },
+    "amap": {
+      "source": 16,
+      "active": 16,
+      "regex_commented": 0,
+      "attributed": 5
+    },
+    "amazon": {
+      "source": 250,
+      "active": 247,
+      "regex_commented": 3,
+      "attributed": 59
+    },
+    "amazontrust": {
+      "source": 3,
+      "active": 3,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "amc": {
+      "source": 5,
+      "active": 5,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "amd": {
+      "source": 6,
+      "active": 6,
+      "regex_commented": 0,
+      "attributed": 1
+    },
+    "amp": {
+      "source": 6,
+      "active": 6,
+      "regex_commented": 0,
+      "attributed": 1
+    },
+    "amplitude": {
+      "source": 22,
+      "active": 22,
+      "regex_commented": 0,
+      "attributed": 21
+    },
+    "anaconda": {
+      "source": 4,
+      "active": 4,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "anandtech": {
+      "source": 1,
+      "active": 1,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "android": {
+      "source": 4,
+      "active": 4,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "anexia": {
+      "source": 33,
+      "active": 33,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "anime": {
+      "source": 21,
+      "active": 21,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "anker": {
+      "source": 12,
+      "active": 12,
+      "regex_commented": 0,
+      "attributed": 7
+    },
+    "annas-archive": {
+      "source": 8,
+      "active": 8,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "anon-v": {
+      "source": 2,
+      "active": 2,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "anthropic": {
+      "source": 21,
+      "active": 21,
+      "regex_commented": 0,
+      "attributed": 2
+    },
+    "ap": {
+      "source": 2,
+      "active": 2,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "apa": {
+      "source": 2,
+      "active": 2,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "aparat": {
+      "source": 3,
+      "active": 3,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "apifox": {
+      "source": 2,
+      "active": 2,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "apipost": {
+      "source": 2,
+      "active": 2,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "apkcombo": {
+      "source": 1,
+      "active": 1,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "apkmirror": {
+      "source": 2,
+      "active": 2,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "apkpure": {
+      "source": 6,
+      "active": 6,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "apple": {
+      "source": 1673,
+      "active": 1673,
+      "regex_commented": 0,
+      "attributed": 307
+    },
+    "apple-cn": {
+      "source": 165,
+      "active": 165,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "apple-dev": {
+      "source": 47,
+      "active": 47,
+      "regex_commented": 0,
+      "attributed": 14
+    },
+    "apple-intelligence": {
+      "source": 5,
+      "active": 5,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "apple-music": {
+      "source": 18,
+      "active": 18,
+      "regex_commented": 0,
+      "attributed": 7
+    },
+    "apple-pki": {
+      "source": 8,
+      "active": 8,
+      "regex_commented": 0,
+      "attributed": 8
+    },
+    "apple-podcasts": {
+      "source": 4,
+      "active": 4,
+      "regex_commented": 0,
+      "attributed": 2
+    },
+    "apple-tvplus": {
+      "source": 8,
+      "active": 8,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "apple-update": {
+      "source": 21,
+      "active": 21,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "appledaily": {
+      "source": 32,
+      "active": 32,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "applysquare": {
+      "source": 2,
+      "active": 2,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "aptoide": {
+      "source": 1,
+      "active": 1,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "archive": {
+      "source": 18,
+      "active": 18,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "archiveofourown": {
+      "source": 4,
+      "active": 4,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "archivetoday": {
+      "source": 7,
+      "active": 7,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "archlinux": {
+      "source": 6,
+      "active": 6,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "arphic": {
+      "source": 4,
+      "active": 4,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "artstation": {
+      "source": 2,
+      "active": 2,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "asahi": {
+      "source": 7,
+      "active": 7,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "askdiandian": {
+      "source": 2,
+      "active": 2,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "asobo": {
+      "source": 3,
+      "active": 3,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "asproex": {
+      "source": 2,
+      "active": 2,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "asus": {
+      "source": 4,
+      "active": 4,
+      "regex_commented": 0,
+      "attributed": 1
+    },
+    "atlassian": {
+      "source": 11,
+      "active": 11,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "att": {
+      "source": 135,
+      "active": 135,
+      "regex_commented": 0,
+      "attributed": 2
+    },
+    "attwatchtv": {
+      "source": 5,
+      "active": 5,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "autodesk": {
+      "source": 558,
+      "active": 558,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "autoru": {
+      "source": 5,
+      "active": 5,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "auxgroup": {
+      "source": 31,
+      "active": 31,
+      "regex_commented": 0,
+      "attributed": 7
+    },
+    "avaxhome": {
+      "source": 7,
+      "active": 7,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "aviasales": {
+      "source": 3,
+      "active": 3,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "avito": {
+      "source": 5,
+      "active": 5,
+      "regex_commented": 0,
+      "attributed": 1
+    },
+    "avmoo": {
+      "source": 3,
+      "active": 3,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "awempire": {
+      "source": 5,
+      "active": 5,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "aws": {
+      "source": 80,
+      "active": 77,
+      "regex_commented": 3,
+      "attributed": 28
+    },
+    "aws-cn": {
+      "source": 28,
+      "active": 26,
+      "regex_commented": 2,
+      "attributed": 28
+    },
+    "azure": {
+      "source": 154,
+      "active": 154,
+      "regex_commented": 0,
+      "attributed": 92
+    },
+    "b3log": {
+      "source": 4,
+      "active": 4,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "bahamut": {
+      "source": 5,
+      "active": 5,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "baidu": {
+      "source": 132,
+      "active": 132,
+      "regex_commented": 0,
+      "attributed": 50
+    },
+    "baishancloud": {
+      "source": 9,
+      "active": 9,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "baltamatica": {
+      "source": 4,
+      "active": 4,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "bamtech": {
+      "source": 3,
+      "active": 3,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "bandcamp": {
+      "source": 2,
+      "active": 2,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "bandwagonhost": {
+      "source": 7,
+      "active": 7,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "bangumi": {
+      "source": 3,
+      "active": 3,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "barrons": {
+      "source": 4,
+      "active": 4,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "bbc": {
+      "source": 28,
+      "active": 28,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "bdsmhub": {
+      "source": 2,
+      "active": 2,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "beats": {
+      "source": 588,
+      "active": 588,
+      "regex_commented": 0,
+      "attributed": 7
+    },
+    "beget": {
+      "source": 14,
+      "active": 14,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "beisen": {
+      "source": 8,
+      "active": 8,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "bestbuy": {
+      "source": 82,
+      "active": 82,
+      "regex_commented": 0,
+      "attributed": 3
+    },
+    "bestchange": {
+      "source": 3,
+      "active": 3,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "bestore": {
+      "source": 3,
+      "active": 3,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "bestv": {
+      "source": 7,
+      "active": 7,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "betboom": {
+      "source": 2,
+      "active": 2,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "bethesda": {
+      "source": 6,
+      "active": 6,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "betterexplained": {
+      "source": 1,
+      "active": 1,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "bilibili": {
+      "source": 53,
+      "active": 53,
+      "regex_commented": 0,
+      "attributed": 4
+    },
+    "bilibili-cdn": {
+      "source": 14,
+      "active": 14,
+      "regex_commented": 0,
+      "attributed": 1
+    },
+    "bilibili-game": {
+      "source": 6,
+      "active": 6,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "bilibili2": {
+      "source": 4,
+      "active": 3,
+      "regex_commented": 1,
+      "attributed": 0
+    },
+    "biliintl": {
+      "source": 11,
+      "active": 11,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "binance": {
+      "source": 45,
+      "active": 45,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "bing": {
+      "source": 41,
+      "active": 41,
+      "regex_commented": 0,
+      "attributed": 9
+    },
+    "bitauto": {
+      "source": 5,
+      "active": 5,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "bitflyer": {
+      "source": 2,
+      "active": 2,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "bitly": {
+      "source": 3,
+      "active": 3,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "bitrix": {
+      "source": 11,
+      "active": 11,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "bitsquare": {
+      "source": 3,
+      "active": 3,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "bitwarden": {
+      "source": 5,
+      "active": 5,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "bjyouth": {
+      "source": 4,
+      "active": 4,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "blender": {
+      "source": 3,
+      "active": 3,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "blizzard": {
+      "source": 25,
+      "active": 25,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "blogspot": {
+      "source": 76,
+      "active": 76,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "bloomberg": {
+      "source": 61,
+      "active": 61,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "bluearchive": {
+      "source": 3,
+      "active": 3,
+      "regex_commented": 0,
+      "attributed": 1
+    },
+    "bluepoch": {
+      "source": 2,
+      "active": 2,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "bluepoch-games": {
+      "source": 1,
+      "active": 1,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "bluesky": {
+      "source": 3,
+      "active": 3,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "blurams": {
+      "source": 2,
+      "active": 2,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "bmw": {
+      "source": 729,
+      "active": 729,
+      "regex_commented": 0,
+      "attributed": 3
+    },
+    "boboporn": {
+      "source": 4,
+      "active": 4,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "boc": {
+      "source": 20,
+      "active": 20,
+      "regex_commented": 0,
+      "attributed": 1
+    },
+    "bohemia": {
+      "source": 9,
+      "active": 9,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "bongacams": {
+      "source": 5,
+      "active": 5,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "booking": {
+      "source": 3,
+      "active": 3,
+      "regex_commented": 0,
+      "attributed": 1
+    },
+    "books": {
+      "source": 2,
+      "active": 2,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "boomerang": {
+      "source": 2,
+      "active": 2,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "bootcdn": {
+      "source": 4,
+      "active": 4,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "bootstrap": {
+      "source": 2,
+      "active": 2,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "borneoschematics": {
+      "source": 5,
+      "active": 5,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "boslife": {
+      "source": 2,
+      "active": 2,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "boxun": {
+      "source": 2,
+      "active": 2,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "boylove": {
+      "source": 5,
+      "active": 5,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "braveux": {
+      "source": 6,
+      "active": 6,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "brazzers": {
+      "source": 5,
+      "active": 5,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "bridgestone": {
+      "source": 98,
+      "active": 98,
+      "regex_commented": 0,
+      "attributed": 3
+    },
+    "brightcove": {
+      "source": 14,
+      "active": 14,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "brilliant": {
+      "source": 1,
+      "active": 1,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "broadcom": {
+      "source": 105,
+      "active": 105,
+      "regex_commented": 0,
+      "attributed": 1
+    },
+    "btdig": {
+      "source": 1,
+      "active": 1,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "bttzyw": {
+      "source": 4,
+      "active": 4,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "bushiroad": {
+      "source": 32,
+      "active": 32,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "buymeacoffee": {
+      "source": 2,
+      "active": 2,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "buypass": {
+      "source": 5,
+      "active": 5,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "bybit": {
+      "source": 16,
+      "active": 16,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "bytedance": {
+      "source": 961,
+      "active": 961,
+      "regex_commented": 0,
+      "attributed": 100
+    },
+    "bytedance-ai-!cn": {
+      "source": 7,
+      "active": 7,
+      "regex_commented": 0,
+      "attributed": 7
+    },
+    "c-span": {
+      "source": 2,
+      "active": 2,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "cabletv": {
+      "source": 5,
+      "active": 5,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "cainiao": {
+      "source": 10,
+      "active": 10,
+      "regex_commented": 0,
+      "attributed": 1
+    },
+    "calgoncarbon": {
+      "source": 19,
+      "active": 19,
+      "regex_commented": 0,
+      "attributed": 1
+    },
+    "cambridge": {
+      "source": 6,
+      "active": 6,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "camwhores": {
+      "source": 2,
+      "active": 2,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "canon": {
+      "source": 71,
+      "active": 71,
+      "regex_commented": 0,
+      "attributed": 2
+    },
+    "canonical": {
+      "source": 12,
+      "active": 12,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "canva": {
+      "source": 6,
+      "active": 6,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "capitalonline": {
+      "source": 2,
+      "active": 2,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "carrotquest": {
+      "source": 23,
+      "active": 23,
+      "regex_commented": 0,
+      "attributed": 11
+    },
+    "cas": {
+      "source": 3,
+      "active": 3,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "casimages": {
+      "source": 1,
+      "active": 1,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "catchplay": {
+      "source": 2,
+      "active": 2,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "category-acg": {
+      "source": 9,
+      "active": 9,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "category-ads": {
+      "source": 850,
+      "active": 849,
+      "regex_commented": 1,
+      "attributed": 737
+    },
+    "category-ads-all": {
+      "source": 910,
+      "active": 909,
+      "regex_commented": 1,
+      "attributed": 781
+    },
+    "category-ads-and-telemetry": {
+      "source": 1148,
+      "active": 1147,
+      "regex_commented": 1,
+      "attributed": 1035
+    },
+    "category-ads-ir": {
+      "source": 7,
+      "active": 7,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "category-ai-!cn": {
+      "source": 224,
+      "active": 223,
+      "regex_commented": 1,
+      "attributed": 15
+    },
+    "category-ai-chat-!cn": {
+      "source": 224,
+      "active": 223,
+      "regex_commented": 1,
+      "attributed": 15
+    },
+    "category-ai-cn": {
+      "source": 133,
+      "active": 133,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "category-ai-ru": {
+      "source": 13,
+      "active": 13,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "category-android-app-download": {
+      "source": 11,
+      "active": 11,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "category-anticensorship": {
+      "source": 128,
+      "active": 128,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "category-antivirus": {
+      "source": 166,
+      "active": 166,
+      "regex_commented": 0,
+      "attributed": 98
+    },
+    "category-automobile-cn": {
+      "source": 52,
+      "active": 52,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "category-bank-cn": {
+      "source": 60,
+      "active": 60,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "category-bank-ir": {
+      "source": 32,
+      "active": 32,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "category-bank-jp": {
+      "source": 84,
+      "active": 84,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "category-bank-mm": {
+      "source": 30,
+      "active": 30,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "category-bank-ru": {
+      "source": 359,
+      "active": 359,
+      "regex_commented": 0,
+      "attributed": 3
+    },
+    "category-betting-ru": {
+      "source": 13,
+      "active": 13,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "category-blog-cn": {
+      "source": 25,
+      "active": 25,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "category-bourse-ir": {
+      "source": 48,
+      "active": 48,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "category-browser-!cn": {
+      "source": 37,
+      "active": 37,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "category-cas": {
+      "source": 259,
+      "active": 259,
+      "regex_commented": 0,
+      "attributed": 31
+    },
+    "category-cdn-!cn": {
+      "source": 197,
+      "active": 197,
+      "regex_commented": 0,
+      "attributed": 32
+    },
+    "category-cdn-cn": {
+      "source": 99,
+      "active": 99,
+      "regex_commented": 0,
+      "attributed": 19
+    },
+    "category-cn-expat": {
+      "source": 384,
+      "active": 384,
+      "regex_commented": 0,
+      "attributed": 384
+    },
+    "category-collaborate-cn": {
+      "source": 26,
+      "active": 26,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "category-communication": {
+      "source": 160,
+      "active": 160,
+      "regex_commented": 0,
+      "attributed": 1
+    },
+    "category-companies": {
+      "source": 8575,
+      "active": 8569,
+      "regex_commented": 6,
+      "attributed": 1105
+    },
+    "category-consent-management": {
+      "source": 14,
+      "active": 14,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "category-container": {
+      "source": 10,
+      "active": 9,
+      "regex_commented": 1,
+      "attributed": 0
+    },
+    "category-cryptocurrency": {
+      "source": 241,
+      "active": 241,
+      "regex_commented": 0,
+      "attributed": 1
+    },
+    "category-ddns": {
+      "source": 111,
+      "active": 111,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "category-dev": {
+      "source": 702,
+      "active": 701,
+      "regex_commented": 1,
+      "attributed": 41
+    },
+    "category-dev-cn": {
+      "source": 135,
+      "active": 135,
+      "regex_commented": 0,
+      "attributed": 6
+    },
+    "category-documents-cn": {
+      "source": 23,
+      "active": 23,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "category-doh": {
+      "source": 127,
+      "active": 127,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "category-ecommerce": {
+      "source": 1330,
+      "active": 1330,
+      "regex_commented": 0,
+      "attributed": 125
+    },
+    "category-ecommerce-ru": {
+      "source": 201,
+      "active": 201,
+      "regex_commented": 0,
+      "attributed": 34
+    },
+    "category-education-cn": {
+      "source": 214,
+      "active": 214,
+      "regex_commented": 0,
+      "attributed": 1
+    },
+    "category-education-ir": {
+      "source": 10,
+      "active": 10,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "category-education-ru": {
+      "source": 20,
+      "active": 20,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "category-electronic-cn": {
+      "source": 93,
+      "active": 93,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "category-emby": {
+      "source": 83,
+      "active": 83,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "category-enhance-gaming": {
+      "source": 18,
+      "active": 18,
+      "regex_commented": 0,
+      "attributed": 6
+    },
+    "category-enterprise-query-platform-cn": {
+      "source": 13,
+      "active": 13,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "category-entertainment": {
+      "source": 2177,
+      "active": 2167,
+      "regex_commented": 10,
+      "attributed": 155
+    },
+    "category-entertainment-cn": {
+      "source": 735,
+      "active": 734,
+      "regex_commented": 1,
+      "attributed": 54
+    },
+    "category-entertainment-ru": {
+      "source": 35,
+      "active": 35,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "category-finance": {
+      "source": 664,
+      "active": 664,
+      "regex_commented": 0,
+      "attributed": 4
+    },
+    "category-flight-simulator": {
+      "source": 81,
+      "active": 81,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "category-food-cn": {
+      "source": 66,
+      "active": 66,
+      "regex_commented": 0,
+      "attributed": 9
+    },
+    "category-forums": {
+      "source": 114,
+      "active": 114,
+      "regex_commented": 0,
+      "attributed": 2
+    },
+    "category-forums-ir": {
+      "source": 2,
+      "active": 2,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "category-forums-ru": {
+      "source": 11,
+      "active": 11,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "category-game-accelerator-cn": {
+      "source": 45,
+      "active": 45,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "category-game-platforms-download": {
+      "source": 492,
+      "active": 492,
+      "regex_commented": 0,
+      "attributed": 25
+    },
+    "category-games": {
+      "source": 1085,
+      "active": 1081,
+      "regex_commented": 4,
+      "attributed": 44
+    },
+    "category-games-!cn": {
+      "source": 887,
+      "active": 884,
+      "regex_commented": 3,
+      "attributed": 42
+    },
+    "category-games-cn": {
+      "source": 198,
+      "active": 197,
+      "regex_commented": 1,
+      "attributed": 2
+    },
+    "category-gov-ir": {
+      "source": 29,
+      "active": 29,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "category-gov-ru": {
+      "source": 409,
+      "active": 409,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "category-hospital-cn": {
+      "source": 11,
+      "active": 11,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "category-httpdns-cn": {
+      "source": 50,
+      "active": 50,
+      "regex_commented": 0,
+      "attributed": 50
+    },
+    "category-insurance-ir": {
+      "source": 19,
+      "active": 19,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "category-ip-geo-detect": {
+      "source": 1703,
+      "active": 1703,
+      "regex_commented": 0,
+      "attributed": 55
+    },
+    "category-ipfs": {
+      "source": 21,
+      "active": 21,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "category-ir": {
+      "source": 190,
+      "active": 190,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "category-logistics-cn": {
+      "source": 160,
+      "active": 160,
+      "regex_commented": 0,
+      "attributed": 1
+    },
+    "category-media": {
+      "source": 1598,
+      "active": 1598,
+      "regex_commented": 0,
+      "attributed": 5
+    },
+    "category-media-cn": {
+      "source": 464,
+      "active": 464,
+      "regex_commented": 0,
+      "attributed": 18
+    },
+    "category-media-ir": {
+      "source": 28,
+      "active": 28,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "category-media-ru": {
+      "source": 148,
+      "active": 148,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "category-media-ru-blocked": {
+      "source": 132,
+      "active": 132,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "category-medicine-ru": {
+      "source": 45,
+      "active": 45,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "category-mobile-repair": {
+      "source": 9,
+      "active": 9,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "category-mooc-cn": {
+      "source": 11,
+      "active": 11,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "category-netdisk-!cn": {
+      "source": 67,
+      "active": 67,
+      "regex_commented": 0,
+      "attributed": 1
+    },
+    "category-netdisk-cn": {
+      "source": 91,
+      "active": 91,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "category-network-security-cn": {
+      "source": 5,
+      "active": 5,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "category-news-ir": {
+      "source": 55,
+      "active": 55,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "category-novel": {
+      "source": 3,
+      "active": 3,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "category-ntp": {
+      "source": 116,
+      "active": 116,
+      "regex_commented": 0,
+      "attributed": 23
+    },
+    "category-ntp-cn": {
+      "source": 23,
+      "active": 23,
+      "regex_commented": 0,
+      "attributed": 23
+    },
+    "category-ntp-jp": {
+      "source": 28,
+      "active": 28,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "category-number-verification-cn": {
+      "source": 7,
+      "active": 6,
+      "regex_commented": 1,
+      "attributed": 0
+    },
+    "category-olympiad-in-informatics": {
+      "source": 19,
+      "active": 19,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "category-orgs": {
+      "source": 131,
+      "active": 131,
+      "regex_commented": 0,
+      "attributed": 1
+    },
+    "category-outsource-cn": {
+      "source": 1,
+      "active": 1,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "category-password-management": {
+      "source": 32,
+      "active": 32,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "category-payment-ir": {
+      "source": 17,
+      "active": 17,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "category-porn": {
+      "source": 6661,
+      "active": 6521,
+      "regex_commented": 140,
+      "attributed": 3
+    },
+    "category-proxy-tunnels": {
+      "source": 16,
+      "active": 16,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "category-pt": {
+      "source": 126,
+      "active": 126,
+      "regex_commented": 0,
+      "attributed": 11
+    },
+    "category-public-tracker": {
+      "source": 262,
+      "active": 262,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "category-remote-control": {
+      "source": 8,
+      "active": 8,
+      "regex_commented": 0,
+      "attributed": 1
+    },
+    "category-retail-ru": {
+      "source": 82,
+      "active": 82,
+      "regex_commented": 0,
+      "attributed": 3
+    },
+    "category-ru": {
+      "source": 1185,
+      "active": 1185,
+      "regex_commented": 0,
+      "attributed": 290
+    },
+    "category-scholar-!cn": {
+      "source": 466,
+      "active": 466,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "category-scholar-cn": {
+      "source": 96,
+      "active": 96,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "category-scholar-hk": {
+      "source": 22,
+      "active": 22,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "category-scholar-ir": {
+      "source": 8,
+      "active": 8,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "category-scholar-uk": {
+      "source": 38,
+      "active": 38,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "category-securities-cn": {
+      "source": 171,
+      "active": 171,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "category-shopping-ir": {
+      "source": 15,
+      "active": 15,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "category-social-media-!cn": {
+      "source": 627,
+      "active": 627,
+      "regex_commented": 0,
+      "attributed": 23
+    },
+    "category-social-media-cn": {
+      "source": 57,
+      "active": 57,
+      "regex_commented": 0,
+      "attributed": 2
+    },
+    "category-social-media-ir": {
+      "source": 11,
+      "active": 11,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "category-speedtest": {
+      "source": 329,
+      "active": 328,
+      "regex_commented": 1,
+      "attributed": 20
+    },
+    "category-stun": {
+      "source": 359,
+      "active": 359,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "category-tech-ir": {
+      "source": 45,
+      "active": 45,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "category-tech-media": {
+      "source": 26,
+      "active": 26,
+      "regex_commented": 0,
+      "attributed": 1
+    },
+    "category-tech-media-ru": {
+      "source": 34,
+      "active": 34,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "category-telemetry": {
+      "source": 298,
+      "active": 298,
+      "regex_commented": 0,
+      "attributed": 298
+    },
+    "category-tm": {
+      "source": 72,
+      "active": 72,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "category-travel-ir": {
+      "source": 7,
+      "active": 7,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "category-travel-ru": {
+      "source": 25,
+      "active": 25,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "category-urlshortner": {
+      "source": 5,
+      "active": 5,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "category-voip": {
+      "source": 9,
+      "active": 9,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "category-vpnservices": {
+      "source": 69,
+      "active": 69,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "category-web-archive": {
+      "source": 18,
+      "active": 18,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "category-wiki-cn": {
+      "source": 15,
+      "active": 15,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "cavporn": {
+      "source": 3,
+      "active": 2,
+      "regex_commented": 1,
+      "attributed": 0
+    },
+    "cbs": {
+      "source": 29,
+      "active": 29,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "ccb": {
+      "source": 16,
+      "active": 16,
+      "regex_commented": 0,
+      "attributed": 2
+    },
+    "cctv": {
+      "source": 47,
+      "active": 47,
+      "regex_commented": 0,
+      "attributed": 1
+    },
+    "cdek": {
+      "source": 3,
+      "active": 3,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "cdn77": {
+      "source": 2,
+      "active": 2,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "cdprojekt": {
+      "source": 7,
+      "active": 7,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "ceno": {
+      "source": 2,
+      "active": 2,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "cerebras": {
+      "source": 1,
+      "active": 1,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "cern": {
+      "source": 7,
+      "active": 7,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "certinomis": {
+      "source": 2,
+      "active": 2,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "certum": {
+      "source": 3,
+      "active": 3,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "changyou": {
+      "source": 9,
+      "active": 9,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "chaoxing": {
+      "source": 35,
+      "active": 35,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "chatango": {
+      "source": 1,
+      "active": 1,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "chatwhores": {
+      "source": 5,
+      "active": 5,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "cheetahmobile": {
+      "source": 11,
+      "active": 11,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "chegg": {
+      "source": 2,
+      "active": 2,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "chesscom": {
+      "source": 2,
+      "active": 2,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "chinabroadnet": {
+      "source": 9,
+      "active": 9,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "chinamobile": {
+      "source": 41,
+      "active": 41,
+      "regex_commented": 0,
+      "attributed": 2
+    },
+    "chinanews": {
+      "source": 9,
+      "active": 9,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "chinapost": {
+      "source": 20,
+      "active": 20,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "chinapower": {
+      "source": 1,
+      "active": 1,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "chinaso": {
+      "source": 2,
+      "active": 2,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "chinatelecom": {
+      "source": 22,
+      "active": 22,
+      "regex_commented": 0,
+      "attributed": 7
+    },
+    "chinatower": {
+      "source": 5,
+      "active": 5,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "chinaunicom": {
+      "source": 25,
+      "active": 25,
+      "regex_commented": 0,
+      "attributed": 5
+    },
+    "chinaz": {
+      "source": 2,
+      "active": 2,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "cian": {
+      "source": 7,
+      "active": 7,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "cisco": {
+      "source": 121,
+      "active": 121,
+      "regex_commented": 0,
+      "attributed": 4
+    },
+    "citic": {
+      "source": 17,
+      "active": 17,
+      "regex_commented": 0,
+      "attributed": 3
+    },
+    "citizenlab": {
+      "source": 2,
+      "active": 2,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "cityu-hk": {
+      "source": 4,
+      "active": 4,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "ciweimao": {
+      "source": 3,
+      "active": 3,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "ck101": {
+      "source": 3,
+      "active": 3,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "clarivate": {
+      "source": 5,
+      "active": 5,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "clearasil": {
+      "source": 3,
+      "active": 3,
+      "regex_commented": 0,
+      "attributed": 2
+    },
+    "clearbit": {
+      "source": 3,
+      "active": 3,
+      "regex_commented": 0,
+      "attributed": 3
+    },
+    "clips4sale": {
+      "source": 3,
+      "active": 3,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "cloudcone": {
+      "source": 4,
+      "active": 4,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "cloudconvert": {
+      "source": 1,
+      "active": 1,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "cloudflare": {
+      "source": 76,
+      "active": 76,
+      "regex_commented": 0,
+      "attributed": 20
+    },
+    "cloudflare-cn": {
+      "source": 19,
+      "active": 19,
+      "regex_commented": 0,
+      "attributed": 19
+    },
+    "cloudflare-ipfs": {
+      "source": 2,
+      "active": 2,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "cloudinary": {
+      "source": 2,
+      "active": 2,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "cloudns": {
+      "source": 2,
+      "active": 2,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "clubhouse": {
+      "source": 3,
+      "active": 3,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "cmb": {
+      "source": 22,
+      "active": 22,
+      "regex_commented": 0,
+      "attributed": 2
+    },
+    "cn": {
+      "source": 110177,
+      "active": 110177,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "cnb": {
+      "source": 2,
+      "active": 2,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "cnbc": {
+      "source": 3,
+      "active": 3,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "cnbeta": {
+      "source": 3,
+      "active": 3,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "cnblogs": {
+      "source": 8,
+      "active": 8,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "cnet": {
+      "source": 5,
+      "active": 5,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "cnki": {
+      "source": 3,
+      "active": 3,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "cnn": {
+      "source": 9,
+      "active": 9,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "code": {
+      "source": 1,
+      "active": 1,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "codeberg": {
+      "source": 2,
+      "active": 2,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "codecademy": {
+      "source": 1,
+      "active": 1,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "codeforces": {
+      "source": 1,
+      "active": 1,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "coding": {
+      "source": 2,
+      "active": 2,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "coinone": {
+      "source": 3,
+      "active": 3,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "collabora": {
+      "source": 4,
+      "active": 4,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "colorfulclouds": {
+      "source": 6,
+      "active": 6,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "comfy": {
+      "source": 4,
+      "active": 4,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "comfy-ui-launcher": {
+      "source": 1,
+      "active": 1,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "comodo": {
+      "source": 2,
+      "active": 2,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "comssone": {
+      "source": 9,
+      "active": 9,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "connectivity-check": {
+      "source": 28,
+      "active": 28,
+      "regex_commented": 0,
+      "attributed": 10
+    },
+    "contentful": {
+      "source": 2,
+      "active": 2,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "coolapk": {
+      "source": 3,
+      "active": 3,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "coomer": {
+      "source": 3,
+      "active": 3,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "copymanga": {
+      "source": 7,
+      "active": 7,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "corel": {
+      "source": 5,
+      "active": 5,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "costco": {
+      "source": 3,
+      "active": 3,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "coupang": {
+      "source": 2,
+      "active": 2,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "coursera": {
+      "source": 4,
+      "active": 4,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "cowlevel": {
+      "source": 2,
+      "active": 2,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "cowtransfer": {
+      "source": 3,
+      "active": 3,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "craigslist": {
+      "source": 1,
+      "active": 1,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "creativecommons": {
+      "source": 4,
+      "active": 4,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "csdn": {
+      "source": 16,
+      "active": 16,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "csis": {
+      "source": 2,
+      "active": 2,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "ctexcel": {
+      "source": 5,
+      "active": 5,
+      "regex_commented": 0,
+      "attributed": 5
+    },
+    "ctrip": {
+      "source": 46,
+      "active": 46,
+      "regex_commented": 0,
+      "attributed": 16
+    },
+    "ctyun": {
+      "source": 67,
+      "active": 67,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "cuhk": {
+      "source": 8,
+      "active": 8,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "cuinc": {
+      "source": 2,
+      "active": 2,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "curseforge": {
+      "source": 2,
+      "active": 2,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "cursor": {
+      "source": 5,
+      "active": 5,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "cuttly": {
+      "source": 1,
+      "active": 1,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "cybertrust": {
+      "source": 2,
+      "active": 2,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "cygames": {
+      "source": 6,
+      "active": 6,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "cylink": {
+      "source": 2,
+      "active": 2,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "dailymail": {
+      "source": 17,
+      "active": 17,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "dailymotion": {
+      "source": 3,
+      "active": 3,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "dandanplay": {
+      "source": 2,
+      "active": 2,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "dandanzan": {
+      "source": 2,
+      "active": 2,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "dangdang": {
+      "source": 2,
+      "active": 2,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "dart": {
+      "source": 3,
+      "active": 3,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "dazn": {
+      "source": 8,
+      "active": 8,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "dcard": {
+      "source": 4,
+      "active": 4,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "ddmaicai": {
+      "source": 9,
+      "active": 9,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "debian": {
+      "source": 3,
+      "active": 3,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "decryptipastore": {
+      "source": 1,
+      "active": 1,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "dedao": {
+      "source": 10,
+      "active": 10,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "deepin": {
+      "source": 15,
+      "active": 15,
+      "regex_commented": 0,
+      "attributed": 2
+    },
+    "deepseek": {
+      "source": 2,
+      "active": 2,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "deezer": {
+      "source": 2,
+      "active": 2,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "dell": {
+      "source": 210,
+      "active": 210,
+      "regex_commented": 0,
+      "attributed": 7
+    },
+    "demonoid": {
+      "source": 1,
+      "active": 1,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "deppon": {
+      "source": 3,
+      "active": 3,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "deribit": {
+      "source": 2,
+      "active": 2,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "dettol": {
+      "source": 35,
+      "active": 35,
+      "regex_commented": 0,
+      "attributed": 1
+    },
+    "deviantart": {
+      "source": 3,
+      "active": 3,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "dewu": {
+      "source": 45,
+      "active": 45,
+      "regex_commented": 0,
+      "attributed": 1
+    },
+    "didi": {
+      "source": 12,
+      "active": 12,
+      "regex_commented": 0,
+      "attributed": 4
+    },
+    "digicert": {
+      "source": 74,
+      "active": 74,
+      "regex_commented": 0,
+      "attributed": 2
+    },
+    "digitalocean": {
+      "source": 6,
+      "active": 6,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "digitalplayground": {
+      "source": 2,
+      "active": 2,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "dingdatech": {
+      "source": 5,
+      "active": 5,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "dingtalk": {
+      "source": 11,
+      "active": 11,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "discord": {
+      "source": 28,
+      "active": 28,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "discourse": {
+      "source": 3,
+      "active": 3,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "discoveryplus": {
+      "source": 3,
+      "active": 3,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "discuz": {
+      "source": 3,
+      "active": 3,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "disney": {
+      "source": 225,
+      "active": 224,
+      "regex_commented": 1,
+      "attributed": 2
+    },
+    "disqus": {
+      "source": 4,
+      "active": 4,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "divar": {
+      "source": 3,
+      "active": 3,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "dji": {
+      "source": 10,
+      "active": 10,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "dlercloud": {
+      "source": 4,
+      "active": 4,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "dlsite": {
+      "source": 10,
+      "active": 10,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "dmit": {
+      "source": 2,
+      "active": 2,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "dmm": {
+      "source": 18,
+      "active": 18,
+      "regex_commented": 0,
+      "attributed": 11
+    },
+    "dmm-porn": {
+      "source": 3,
+      "active": 3,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "dnspod": {
+      "source": 14,
+      "active": 14,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "docker": {
+      "source": 6,
+      "active": 6,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "doi": {
+      "source": 2,
+      "active": 2,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "dola": {
+      "source": 4,
+      "active": 4,
+      "regex_commented": 0,
+      "attributed": 4
+    },
+    "dongchedi": {
+      "source": 8,
+      "active": 8,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "dongjiao": {
+      "source": 4,
+      "active": 4,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "douban": {
+      "source": 3,
+      "active": 3,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "doubao": {
+      "source": 33,
+      "active": 33,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "douyin": {
+      "source": 71,
+      "active": 71,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "douyu": {
+      "source": 7,
+      "active": 7,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "dowjones": {
+      "source": 4,
+      "active": 4,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "dribbble": {
+      "source": 2,
+      "active": 2,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "dropbox": {
+      "source": 25,
+      "active": 25,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "drweb": {
+      "source": 12,
+      "active": 12,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "dslreports": {
+      "source": 3,
+      "active": 3,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "dsn-host": {
+      "source": 3,
+      "active": 3,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "duckduckgo": {
+      "source": 44,
+      "active": 44,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "duitang": {
+      "source": 2,
+      "active": 2,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "duolingo": {
+      "source": 5,
+      "active": 5,
+      "regex_commented": 0,
+      "attributed": 4
+    },
+    "duowan": {
+      "source": 2,
+      "active": 2,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "durex": {
+      "source": 62,
+      "active": 62,
+      "regex_commented": 0,
+      "attributed": 3
+    },
+    "duyaoss": {
+      "source": 2,
+      "active": 2,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "dw": {
+      "source": 2,
+      "active": 2,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "dwion": {
+      "source": 14,
+      "active": 14,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "dyna": {
+      "source": 5,
+      "active": 5,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "dynu": {
+      "source": 21,
+      "active": 21,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "dzen": {
+      "source": 4,
+      "active": 4,
+      "regex_commented": 0,
+      "attributed": 2
+    },
+    "ea": {
+      "source": 165,
+      "active": 165,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "eastmoney": {
+      "source": 8,
+      "active": 8,
+      "regex_commented": 0,
+      "attributed": 1
+    },
+    "easylist": {
+      "source": 2,
+      "active": 2,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "ebay": {
+      "source": 363,
+      "active": 363,
+      "regex_commented": 0,
+      "attributed": 37
+    },
+    "ebuyer": {
+      "source": 1,
+      "active": 1,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "economist": {
+      "source": 4,
+      "active": 4,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "eduhk": {
+      "source": 3,
+      "active": 3,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "edx": {
+      "source": 2,
+      "active": 2,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "egghead": {
+      "source": 1,
+      "active": 1,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "ehentai": {
+      "source": 8,
+      "active": 8,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "electron": {
+      "source": 1,
+      "active": 1,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "eleme": {
+      "source": 12,
+      "active": 12,
+      "regex_commented": 0,
+      "attributed": 3
+    },
+    "elevenlabs": {
+      "source": 3,
+      "active": 3,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "elsevier": {
+      "source": 14,
+      "active": 14,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "embark": {
+      "source": 4,
+      "active": 4,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "embedly": {
+      "source": 3,
+      "active": 3,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "embl": {
+      "source": 7,
+      "active": 7,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "emojipedia": {
+      "source": 4,
+      "active": 4,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "eneba": {
+      "source": 2,
+      "active": 2,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "enfa": {
+      "source": 31,
+      "active": 31,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "entermediadb": {
+      "source": 2,
+      "active": 2,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "entrust": {
+      "source": 10,
+      "active": 10,
+      "regex_commented": 0,
+      "attributed": 1
+    },
+    "envato": {
+      "source": 4,
+      "active": 4,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "envybox": {
+      "source": 21,
+      "active": 21,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "epicbrowser": {
+      "source": 1,
+      "active": 1,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "epicgames": {
+      "source": 33,
+      "active": 30,
+      "regex_commented": 3,
+      "attributed": 2
+    },
+    "epochmediagroup": {
+      "source": 68,
+      "active": 68,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "erolabs": {
+      "source": 13,
+      "active": 13,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "escapefromtarkov": {
+      "source": 3,
+      "active": 3,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "eset": {
+      "source": 9,
+      "active": 9,
+      "regex_commented": 0,
+      "attributed": 1
+    },
+    "espn": {
+      "source": 11,
+      "active": 11,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "espressif": {
+      "source": 7,
+      "active": 7,
+      "regex_commented": 0,
+      "attributed": 3
+    },
+    "esri": {
+      "source": 3,
+      "active": 3,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "ethereum": {
+      "source": 4,
+      "active": 4,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "everbright": {
+      "source": 15,
+      "active": 15,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "evernote": {
+      "source": 1,
+      "active": 1,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "f-droid": {
+      "source": 4,
+      "active": 4,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "facebook": {
+      "source": 397,
+      "active": 397,
+      "regex_commented": 0,
+      "attributed": 3
+    },
+    "facebook-dev": {
+      "source": 44,
+      "active": 44,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "faceit": {
+      "source": 3,
+      "active": 3,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "falungong": {
+      "source": 131,
+      "active": 131,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "familymart": {
+      "source": 7,
+      "active": 7,
+      "regex_commented": 0,
+      "attributed": 1
+    },
+    "fandom": {
+      "source": 12,
+      "active": 12,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "fanfiction": {
+      "source": 1,
+      "active": 1,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "fans66": {
+      "source": 2,
+      "active": 2,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "fansta": {
+      "source": 5,
+      "active": 5,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "farfetch": {
+      "source": 8,
+      "active": 8,
+      "regex_commented": 0,
+      "attributed": 3
+    },
+    "faronics": {
+      "source": 18,
+      "active": 18,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "fastlane": {
+      "source": 2,
+      "active": 2,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "fastly": {
+      "source": 9,
+      "active": 9,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "faststone": {
+      "source": 1,
+      "active": 1,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "fcbox": {
+      "source": 2,
+      "active": 2,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "fedora": {
+      "source": 6,
+      "active": 6,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "feedly": {
+      "source": 1,
+      "active": 1,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "feishu": {
+      "source": 43,
+      "active": 43,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "fengxing": {
+      "source": 7,
+      "active": 7,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "fflogs": {
+      "source": 3,
+      "active": 3,
+      "regex_commented": 0,
+      "attributed": 1
+    },
+    "fibank": {
+      "source": 3,
+      "active": 3,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "ficbook": {
+      "source": 6,
+      "active": 6,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "figma": {
+      "source": 1,
+      "active": 1,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "filimo": {
+      "source": 2,
+      "active": 2,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "finish": {
+      "source": 41,
+      "active": 41,
+      "regex_commented": 0,
+      "attributed": 2
+    },
+    "firebase": {
+      "source": 23,
+      "active": 23,
+      "regex_commented": 0,
+      "attributed": 5
+    },
+    "firefox": {
+      "source": 8,
+      "active": 8,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "flatpak": {
+      "source": 2,
+      "active": 2,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "flibusta": {
+      "source": 2,
+      "active": 2,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "flickr": {
+      "source": 5,
+      "active": 5,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "flowus": {
+      "source": 2,
+      "active": 2,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "flowwow": {
+      "source": 2,
+      "active": 2,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "flutter": {
+      "source": 3,
+      "active": 3,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "fluxer": {
+      "source": 11,
+      "active": 11,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "flyio": {
+      "source": 3,
+      "active": 3,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "focuschina": {
+      "source": 5,
+      "active": 5,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "fonbet": {
+      "source": 4,
+      "active": 4,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "fontawesome": {
+      "source": 2,
+      "active": 2,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "fontexplorer": {
+      "source": 1,
+      "active": 1,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "fonts": {
+      "source": 2,
+      "active": 2,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "fontshop": {
+      "source": 4,
+      "active": 4,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "fontsinuse": {
+      "source": 1,
+      "active": 1,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "forbes": {
+      "source": 2,
+      "active": 2,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "formula1": {
+      "source": 3,
+      "active": 3,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "forza": {
+      "source": 5,
+      "active": 5,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "fox": {
+      "source": 245,
+      "active": 245,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "fqnovel": {
+      "source": 47,
+      "active": 47,
+      "regex_commented": 0,
+      "attributed": 15
+    },
+    "framer": {
+      "source": 5,
+      "active": 5,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "freebuff": {
+      "source": 2,
+      "active": 2,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "freecodecamp": {
+      "source": 1,
+      "active": 1,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "freenode": {
+      "source": 1,
+      "active": 1,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "ft": {
+      "source": 22,
+      "active": 22,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "ftv": {
+      "source": 3,
+      "active": 3,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "funpay": {
+      "source": 3,
+      "active": 3,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "futu": {
+      "source": 21,
+      "active": 21,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "fzdm": {
+      "source": 2,
+      "active": 2,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "gaijin": {
+      "source": 13,
+      "active": 13,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "gamersky": {
+      "source": 6,
+      "active": 6,
+      "regex_commented": 0,
+      "attributed": 5
+    },
+    "gamesplanet": {
+      "source": 3,
+      "active": 3,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "gandi": {
+      "source": 1,
+      "active": 1,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "ganji": {
+      "source": 4,
+      "active": 4,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "gannett": {
+      "source": 5,
+      "active": 5,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "garena": {
+      "source": 16,
+      "active": 16,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "gateio": {
+      "source": 8,
+      "active": 8,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "geetest": {
+      "source": 2,
+      "active": 2,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "gemfury": {
+      "source": 6,
+      "active": 6,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "genotek-ru": {
+      "source": 9,
+      "active": 9,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "geolocation-!cn": {
+      "source": 27401,
+      "active": 27250,
+      "regex_commented": 151,
+      "attributed": 0
+    },
+    "geolocation-cn": {
+      "source": 5577,
+      "active": 5574,
+      "regex_commented": 3,
+      "attributed": 87
+    },
+    "gettyimages": {
+      "source": 25,
+      "active": 25,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "getui": {
+      "source": 7,
+      "active": 7,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "gfw": {
+      "source": 4465,
+      "active": 4465,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "gfycat": {
+      "source": 1,
+      "active": 1,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "ggsel": {
+      "source": 2,
+      "active": 2,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "giffgaff": {
+      "source": 2,
+      "active": 2,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "gigabyte": {
+      "source": 7,
+      "active": 7,
+      "regex_commented": 0,
+      "attributed": 2
+    },
+    "gimy": {
+      "source": 4,
+      "active": 4,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "gismeteo": {
+      "source": 7,
+      "active": 7,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "gitbook": {
+      "source": 2,
+      "active": 2,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "gitee": {
+      "source": 3,
+      "active": 3,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "github": {
+      "source": 66,
+      "active": 66,
+      "regex_commented": 0,
+      "attributed": 4
+    },
+    "github-copilot": {
+      "source": 7,
+      "active": 7,
+      "regex_commented": 0,
+      "attributed": 2
+    },
+    "github1s": {
+      "source": 2,
+      "active": 2,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "gitlab": {
+      "source": 5,
+      "active": 5,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "gitv": {
+      "source": 2,
+      "active": 2,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "globalsign": {
+      "source": 21,
+      "active": 21,
+      "regex_commented": 0,
+      "attributed": 7
+    },
+    "globalvoices": {
+      "source": 2,
+      "active": 2,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "globo": {
+      "source": 40,
+      "active": 40,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "glyphs": {
+      "source": 1,
+      "active": 1,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "gmo-internet": {
+      "source": 145,
+      "active": 145,
+      "regex_commented": 0,
+      "attributed": 7
+    },
+    "godaddy": {
+      "source": 5,
+      "active": 5,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "gofundme": {
+      "source": 1,
+      "active": 1,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "gog": {
+      "source": 8,
+      "active": 8,
+      "regex_commented": 0,
+      "attributed": 2
+    },
+    "golang": {
+      "source": 8,
+      "active": 8,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "goodreads": {
+      "source": 2,
+      "active": 2,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "google": {
+      "source": 1081,
+      "active": 1079,
+      "regex_commented": 2,
+      "attributed": 189
+    },
+    "google-cn": {
+      "source": 112,
+      "active": 112,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "google-deepmind": {
+      "source": 50,
+      "active": 50,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "google-gemini": {
+      "source": 50,
+      "active": 50,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "google-play": {
+      "source": 10,
+      "active": 8,
+      "regex_commented": 2,
+      "attributed": 3
+    },
+    "google-registry": {
+      "source": 13,
+      "active": 13,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "google-registry-tld": {
+      "source": 20,
+      "active": 20,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "google-scholar": {
+      "source": 76,
+      "active": 76,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "google-trust-services": {
+      "source": 12,
+      "active": 12,
+      "regex_commented": 0,
+      "attributed": 7
+    },
+    "googlefcm": {
+      "source": 12,
+      "active": 12,
+      "regex_commented": 0,
+      "attributed": 7
+    },
+    "goproxy": {
+      "source": 2,
+      "active": 2,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "gracg": {
+      "source": 2,
+      "active": 2,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "grafanalabs": {
+      "source": 2,
+      "active": 2,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "grapheneos": {
+      "source": 16,
+      "active": 16,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "gravatar": {
+      "source": 1,
+      "active": 1,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "greatfire": {
+      "source": 12,
+      "active": 12,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "gree": {
+      "source": 7,
+      "active": 7,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "groq": {
+      "source": 1,
+      "active": 1,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "group-ib": {
+      "source": 30,
+      "active": 30,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "growingio": {
+      "source": 6,
+      "active": 6,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "gucci": {
+      "source": 7,
+      "active": 7,
+      "regex_commented": 0,
+      "attributed": 1
+    },
+    "guo": {
+      "source": 21,
+      "active": 21,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "guokr": {
+      "source": 2,
+      "active": 2,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "habr": {
+      "source": 2,
+      "active": 2,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "haier": {
+      "source": 7,
+      "active": 7,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "hainanairlines": {
+      "source": 4,
+      "active": 4,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "haitang": {
+      "source": 17,
+      "active": 17,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "hamivideo": {
+      "source": 19,
+      "active": 19,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "hanyi": {
+      "source": 7,
+      "active": 7,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "harpercollins": {
+      "source": 20,
+      "active": 20,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "hashicorp": {
+      "source": 8,
+      "active": 8,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "haskell": {
+      "source": 3,
+      "active": 3,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "haveibeenpwned": {
+      "source": 2,
+      "active": 2,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "hbo": {
+      "source": 65,
+      "active": 65,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "hcaptcha": {
+      "source": 3,
+      "active": 3,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "hdrezka": {
+      "source": 16,
+      "active": 16,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "headhunter": {
+      "source": 8,
+      "active": 8,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "hentaichen": {
+      "source": 6,
+      "active": 6,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "hentaivn": {
+      "source": 4,
+      "active": 4,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "herogame": {
+      "source": 5,
+      "active": 5,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "heroku": {
+      "source": 12,
+      "active": 12,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "hetzner": {
+      "source": 15,
+      "active": 15,
+      "regex_commented": 0,
+      "attributed": 1
+    },
+    "heyzo": {
+      "source": 2,
+      "active": 2,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "hikvision": {
+      "source": 8,
+      "active": 8,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "hinet": {
+      "source": 6,
+      "active": 6,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "hinet-eca": {
+      "source": 5,
+      "active": 5,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "hisense": {
+      "source": 8,
+      "active": 8,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "hitun": {
+      "source": 2,
+      "active": 2,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "hkbn": {
+      "source": 6,
+      "active": 6,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "hkbu": {
+      "source": 3,
+      "active": 3,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "hkedcity": {
+      "source": 3,
+      "active": 3,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "hketgroup": {
+      "source": 13,
+      "active": 13,
+      "regex_commented": 0,
+      "attributed": 2
+    },
+    "hkgolden": {
+      "source": 2,
+      "active": 2,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "hkt": {
+      "source": 13,
+      "active": 13,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "hku": {
+      "source": 4,
+      "active": 4,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "hkust": {
+      "source": 4,
+      "active": 4,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "hm": {
+      "source": 2,
+      "active": 2,
+      "regex_commented": 0,
+      "attributed": 1
+    },
+    "homebrew": {
+      "source": 2,
+      "active": 2,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "homedepot": {
+      "source": 2,
+      "active": 2,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "hongkongpost": {
+      "source": 2,
+      "active": 2,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "honor": {
+      "source": 8,
+      "active": 8,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "hooligapps": {
+      "source": 8,
+      "active": 8,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "hotstar": {
+      "source": 6,
+      "active": 5,
+      "regex_commented": 1,
+      "attributed": 0
+    },
+    "hoyoverse": {
+      "source": 9,
+      "active": 9,
+      "regex_commented": 0,
+      "attributed": 1
+    },
+    "hp": {
+      "source": 158,
+      "active": 158,
+      "regex_commented": 0,
+      "attributed": 1
+    },
+    "hpe": {
+      "source": 16,
+      "active": 16,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "hsbc": {
+      "source": 48,
+      "active": 48,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "hsbc-cn": {
+      "source": 3,
+      "active": 3,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "httpdns": {
+      "source": 22,
+      "active": 22,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "huanghuagang": {
+      "source": 1,
+      "active": 1,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "huawei": {
+      "source": 345,
+      "active": 345,
+      "regex_commented": 0,
+      "attributed": 46
+    },
+    "huawei-dev": {
+      "source": 23,
+      "active": 23,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "huaweicloud": {
+      "source": 291,
+      "active": 291,
+      "regex_commented": 0,
+      "attributed": 44
+    },
+    "hubblephone": {
+      "source": 2,
+      "active": 2,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "huffpost": {
+      "source": 18,
+      "active": 18,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "hugecore": {
+      "source": 3,
+      "active": 3,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "huggingface": {
+      "source": 3,
+      "active": 3,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "hujiang": {
+      "source": 5,
+      "active": 5,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "hulu": {
+      "source": 48,
+      "active": 48,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "humblebundle": {
+      "source": 2,
+      "active": 2,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "hunantv": {
+      "source": 13,
+      "active": 13,
+      "regex_commented": 0,
+      "attributed": 6
+    },
+    "huobi": {
+      "source": 10,
+      "active": 10,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "hupu": {
+      "source": 5,
+      "active": 5,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "hupun": {
+      "source": 5,
+      "active": 5,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "hurricaneelectric": {
+      "source": 1,
+      "active": 1,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "huya": {
+      "source": 2,
+      "active": 2,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "hypergryph": {
+      "source": 18,
+      "active": 18,
+      "regex_commented": 0,
+      "attributed": 6
+    },
+    "ibkr": {
+      "source": 21,
+      "active": 21,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "ibm": {
+      "source": 20,
+      "active": 20,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "icable": {
+      "source": 6,
+      "active": 6,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "icbc": {
+      "source": 58,
+      "active": 58,
+      "regex_commented": 0,
+      "attributed": 45
+    },
+    "icloud": {
+      "source": 53,
+      "active": 53,
+      "regex_commented": 0,
+      "attributed": 7
+    },
+    "icloudprivaterelay": {
+      "source": 3,
+      "active": 3,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "ideco-ru": {
+      "source": 3,
+      "active": 3,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "identrust": {
+      "source": 3,
+      "active": 3,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "idg": {
+      "source": 8,
+      "active": 8,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "ieee": {
+      "source": 54,
+      "active": 54,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "ifanr": {
+      "source": 7,
+      "active": 7,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "ifast": {
+      "source": 14,
+      "active": 14,
+      "regex_commented": 0,
+      "attributed": 1
+    },
+    "iflytek": {
+      "source": 11,
+      "active": 11,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "ihuman": {
+      "source": 2,
+      "active": 2,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "iina": {
+      "source": 1,
+      "active": 1,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "ikea": {
+      "source": 95,
+      "active": 95,
+      "regex_commented": 0,
+      "attributed": 4
+    },
+    "illgames": {
+      "source": 2,
+      "active": 2,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "illusion": {
+      "source": 2,
+      "active": 2,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "illusion-nonofficial": {
+      "source": 29,
+      "active": 29,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "imagebam": {
+      "source": 1,
+      "active": 1,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "imagecurl": {
+      "source": 3,
+      "active": 3,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "imageshack": {
+      "source": 2,
+      "active": 2,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "imagetwist": {
+      "source": 1,
+      "active": 1,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "imdb": {
+      "source": 5,
+      "active": 5,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "imgbb": {
+      "source": 3,
+      "active": 3,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "imgix": {
+      "source": 2,
+      "active": 2,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "imgur": {
+      "source": 3,
+      "active": 3,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "imperialcollege": {
+      "source": 4,
+      "active": 4,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "infowars": {
+      "source": 3,
+      "active": 3,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "infrapedia": {
+      "source": 1,
+      "active": 1,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "inoreader": {
+      "source": 1,
+      "active": 1,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "inshot": {
+      "source": 3,
+      "active": 3,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "insider": {
+      "source": 16,
+      "active": 16,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "instagram": {
+      "source": 74,
+      "active": 74,
+      "regex_commented": 0,
+      "attributed": 2
+    },
+    "intel": {
+      "source": 287,
+      "active": 287,
+      "regex_commented": 0,
+      "attributed": 1
+    },
+    "intel-dev": {
+      "source": 17,
+      "active": 17,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "intercom": {
+      "source": 4,
+      "active": 4,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "internet-archive": {
+      "source": 3,
+      "active": 3,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "intsig": {
+      "source": 5,
+      "active": 5,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "intuit": {
+      "source": 35,
+      "active": 35,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "ipip": {
+      "source": 2,
+      "active": 2,
+      "regex_commented": 0,
+      "attributed": 1
+    },
+    "iqiyi": {
+      "source": 20,
+      "active": 20,
+      "regex_commented": 0,
+      "attributed": 11
+    },
+    "isgd": {
+      "source": 2,
+      "active": 2,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "ishumei": {
+      "source": 10,
+      "active": 10,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "itchio": {
+      "source": 2,
+      "active": 2,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "itiger": {
+      "source": 9,
+      "active": 9,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "itunes": {
+      "source": 101,
+      "active": 101,
+      "regex_commented": 0,
+      "attributed": 53
+    },
+    "ixbt": {
+      "source": 9,
+      "active": 9,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "ixsystems": {
+      "source": 2,
+      "active": 2,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "iyf": {
+      "source": 2,
+      "active": 2,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "jable": {
+      "source": 3,
+      "active": 3,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "japonx": {
+      "source": 4,
+      "active": 4,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "java": {
+      "source": 3,
+      "active": 3,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "javbus": {
+      "source": 3,
+      "active": 3,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "javcc": {
+      "source": 2,
+      "active": 2,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "javdb": {
+      "source": 5,
+      "active": 4,
+      "regex_commented": 1,
+      "attributed": 0
+    },
+    "javwide": {
+      "source": 2,
+      "active": 2,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "jd": {
+      "source": 255,
+      "active": 255,
+      "regex_commented": 0,
+      "attributed": 12
+    },
+    "jetbrains": {
+      "source": 24,
+      "active": 24,
+      "regex_commented": 0,
+      "attributed": 2
+    },
+    "jetbrains-ai": {
+      "source": 3,
+      "active": 3,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "jfrog": {
+      "source": 4,
+      "active": 4,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "jianshu": {
+      "source": 3,
+      "active": 3,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "jibencaozuo": {
+      "source": 3,
+      "active": 3,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "jiemian": {
+      "source": 8,
+      "active": 8,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "jiguang": {
+      "source": 18,
+      "active": 18,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "jinshuju": {
+      "source": 3,
+      "active": 3,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "jiyukobo": {
+      "source": 1,
+      "active": 1,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "jkf": {
+      "source": 5,
+      "active": 5,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "jlc": {
+      "source": 43,
+      "active": 43,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "johren": {
+      "source": 2,
+      "active": 2,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "jquery": {
+      "source": 3,
+      "active": 3,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "jsdelivr": {
+      "source": 3,
+      "active": 3,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "jtexpress": {
+      "source": 22,
+      "active": 22,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "juejin": {
+      "source": 12,
+      "active": 12,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "jushuitan": {
+      "source": 24,
+      "active": 24,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "justav": {
+      "source": 3,
+      "active": 3,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "justmysocks": {
+      "source": 4,
+      "active": 4,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "jutongbao": {
+      "source": 3,
+      "active": 3,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "jwplayer": {
+      "source": 6,
+      "active": 6,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "kaggle": {
+      "source": 4,
+      "active": 4,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "kakao": {
+      "source": 57,
+      "active": 57,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "kanzhongguo": {
+      "source": 16,
+      "active": 16,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "kaspersky": {
+      "source": 132,
+      "active": 132,
+      "regex_commented": 0,
+      "attributed": 97
+    },
+    "kechuang": {
+      "source": 2,
+      "active": 2,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "keep": {
+      "source": 5,
+      "active": 5,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "kemono": {
+      "source": 3,
+      "active": 3,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "kernel": {
+      "source": 1,
+      "active": 1,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "keybase": {
+      "source": 2,
+      "active": 2,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "khanacademy": {
+      "source": 2,
+      "active": 2,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "kick": {
+      "source": 1,
+      "active": 1,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "kindle": {
+      "source": 20,
+      "active": 20,
+      "regex_commented": 0,
+      "attributed": 3
+    },
+    "kindle4rss": {
+      "source": 1,
+      "active": 1,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "kingkonglive": {
+      "source": 2,
+      "active": 2,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "kingsoft": {
+      "source": 45,
+      "active": 45,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "kinopoisk": {
+      "source": 5,
+      "active": 5,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "kinopub": {
+      "source": 19,
+      "active": 18,
+      "regex_commented": 1,
+      "attributed": 0
+    },
+    "kkbox": {
+      "source": 5,
+      "active": 5,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "kktv": {
+      "source": 3,
+      "active": 3,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "kodi": {
+      "source": 2,
+      "active": 2,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "kodik": {
+      "source": 5,
+      "active": 5,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "konachan": {
+      "source": 2,
+      "active": 2,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "konami": {
+      "source": 19,
+      "active": 19,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "kontur": {
+      "source": 7,
+      "active": 7,
+      "regex_commented": 0,
+      "attributed": 2
+    },
+    "koolearn": {
+      "source": 3,
+      "active": 3,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "kraken": {
+      "source": 2,
+      "active": 2,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "ku6": {
+      "source": 3,
+      "active": 3,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "kuaidi100": {
+      "source": 4,
+      "active": 4,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "kuaikan": {
+      "source": 3,
+      "active": 3,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "kuaishou": {
+      "source": 40,
+      "active": 40,
+      "regex_commented": 0,
+      "attributed": 8
+    },
+    "kuaiyikeji": {
+      "source": 3,
+      "active": 3,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "kubakuba": {
+      "source": 2,
+      "active": 2,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "kubernetes": {
+      "source": 2,
+      "active": 2,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "kucoin": {
+      "source": 2,
+      "active": 2,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "kugou": {
+      "source": 19,
+      "active": 19,
+      "regex_commented": 0,
+      "attributed": 3
+    },
+    "kurogames": {
+      "source": 13,
+      "active": 13,
+      "regex_commented": 0,
+      "attributed": 6
+    },
+    "kuwo": {
+      "source": 3,
+      "active": 3,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "kyodonews": {
+      "source": 9,
+      "active": 9,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "lagou": {
+      "source": 2,
+      "active": 2,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "landian": {
+      "source": 7,
+      "active": 7,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "lantern": {
+      "source": 2,
+      "active": 2,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "lanzou": {
+      "source": 28,
+      "active": 28,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "laracasts": {
+      "source": 1,
+      "active": 1,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "lark": {
+      "source": 88,
+      "active": 88,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "lark-global": {
+      "source": 31,
+      "active": 31,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "lastfm": {
+      "source": 4,
+      "active": 4,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "lastpass": {
+      "source": 3,
+      "active": 3,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "launchpad": {
+      "source": 5,
+      "active": 5,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "lavteam": {
+      "source": 1,
+      "active": 1,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "le": {
+      "source": 13,
+      "active": 13,
+      "regex_commented": 0,
+      "attributed": 4
+    },
+    "lenovo": {
+      "source": 61,
+      "active": 61,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "lethalhardcore": {
+      "source": 2,
+      "active": 2,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "letsencrypt": {
+      "source": 3,
+      "active": 3,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "lg": {
+      "source": 10,
+      "active": 10,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "lianjia": {
+      "source": 5,
+      "active": 5,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "liberapay": {
+      "source": 2,
+      "active": 2,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "libgen": {
+      "source": 8,
+      "active": 8,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "librewolf": {
+      "source": 2,
+      "active": 2,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "liepin": {
+      "source": 3,
+      "active": 3,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "lifewire": {
+      "source": 1,
+      "active": 1,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "ligastavok": {
+      "source": 4,
+      "active": 4,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "lighter": {
+      "source": 3,
+      "active": 3,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "lihkg": {
+      "source": 2,
+      "active": 2,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "likee": {
+      "source": 35,
+      "active": 35,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "limelight": {
+      "source": 8,
+      "active": 8,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "linakesi": {
+      "source": 4,
+      "active": 4,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "line": {
+      "source": 20,
+      "active": 20,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "linguee": {
+      "source": 2,
+      "active": 2,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "linkedin": {
+      "source": 12,
+      "active": 12,
+      "regex_commented": 0,
+      "attributed": 2
+    },
+    "linotype": {
+      "source": 1,
+      "active": 1,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "linux": {
+      "source": 1,
+      "active": 1,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "linuxdo": {
+      "source": 2,
+      "active": 2,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "lisiku": {
+      "source": 2,
+      "active": 2,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "litv": {
+      "source": 11,
+      "active": 11,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "livejournal": {
+      "source": 2,
+      "active": 2,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "liveperson": {
+      "source": 2,
+      "active": 2,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "lizhi": {
+      "source": 6,
+      "active": 6,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "lkcoffee": {
+      "source": 3,
+      "active": 3,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "localbitcoins": {
+      "source": 2,
+      "active": 2,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "localizejs": {
+      "source": 3,
+      "active": 3,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "logitech": {
+      "source": 13,
+      "active": 13,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "londonreal": {
+      "source": 2,
+      "active": 2,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "longbridge": {
+      "source": 12,
+      "active": 12,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "louisvuitton": {
+      "source": 3,
+      "active": 3,
+      "regex_commented": 0,
+      "attributed": 2
+    },
+    "lowiro": {
+      "source": 1,
+      "active": 1,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "ltn": {
+      "source": 2,
+      "active": 2,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "lumion": {
+      "source": 6,
+      "active": 6,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "lysol": {
+      "source": 9,
+      "active": 9,
+      "regex_commented": 0,
+      "attributed": 2
+    },
+    "madshi": {
+      "source": 4,
+      "active": 4,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "mafengwo": {
+      "source": 3,
+      "active": 3,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "magnit": {
+      "source": 4,
+      "active": 4,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "mailcom": {
+      "source": 4,
+      "active": 4,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "mailru": {
+      "source": 301,
+      "active": 301,
+      "regex_commented": 0,
+      "attributed": 70
+    },
+    "mailru-group": {
+      "source": 301,
+      "active": 301,
+      "regex_commented": 0,
+      "attributed": 70
+    },
+    "mainichi": {
+      "source": 10,
+      "active": 10,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "manhuagui": {
+      "source": 2,
+      "active": 2,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "manhuaren": {
+      "source": 10,
+      "active": 10,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "manorama": {
+      "source": 12,
+      "active": 12,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "manoto": {
+      "source": 2,
+      "active": 2,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "manus": {
+      "source": 2,
+      "active": 2,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "maocloud": {
+      "source": 3,
+      "active": 3,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "mapbox": {
+      "source": 2,
+      "active": 2,
+      "regex_commented": 0,
+      "attributed": 1
+    },
+    "marvel": {
+      "source": 10,
+      "active": 10,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "mastercard": {
+      "source": 184,
+      "active": 184,
+      "regex_commented": 0,
+      "attributed": 6
+    },
+    "masterclass": {
+      "source": 1,
+      "active": 1,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "matrix": {
+      "source": 9,
+      "active": 9,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "matters": {
+      "source": 4,
+      "active": 4,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "mcdonalds": {
+      "source": 43,
+      "active": 43,
+      "regex_commented": 0,
+      "attributed": 4
+    },
+    "mdn": {
+      "source": 9,
+      "active": 9,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "meadjohnson": {
+      "source": 6,
+      "active": 6,
+      "regex_commented": 0,
+      "attributed": 2
+    },
+    "mediachinesegroup": {
+      "source": 21,
+      "active": 21,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "medium": {
+      "source": 2,
+      "active": 2,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "meduza": {
+      "source": 2,
+      "active": 2,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "mega": {
+      "source": 7,
+      "active": 7,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "megafon": {
+      "source": 17,
+      "active": 17,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "meipian": {
+      "source": 3,
+      "active": 3,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "meitu": {
+      "source": 13,
+      "active": 13,
+      "regex_commented": 0,
+      "attributed": 1
+    },
+    "meituan": {
+      "source": 19,
+      "active": 19,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "meizu": {
+      "source": 6,
+      "active": 6,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "messenger": {
+      "source": 4,
+      "active": 4,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "meta": {
+      "source": 557,
+      "active": 557,
+      "regex_commented": 0,
+      "attributed": 5
+    },
+    "meta-ai": {
+      "source": 8,
+      "active": 8,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "metabrainz": {
+      "source": 8,
+      "active": 8,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "metacritic": {
+      "source": 1,
+      "active": 1,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "metart": {
+      "source": 5,
+      "active": 5,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "miaomiaozhe": {
+      "source": 2,
+      "active": 2,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "microsoft": {
+      "source": 763,
+      "active": 763,
+      "regex_commented": 0,
+      "attributed": 210
+    },
+    "microsoft-dev": {
+      "source": 80,
+      "active": 80,
+      "regex_commented": 0,
+      "attributed": 7
+    },
+    "microsoft-pki": {
+      "source": 6,
+      "active": 6,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "midea": {
+      "source": 13,
+      "active": 13,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "mihoyo": {
+      "source": 26,
+      "active": 25,
+      "regex_commented": 1,
+      "attributed": 3
+    },
+    "mihoyo-cn": {
+      "source": 17,
+      "active": 16,
+      "regex_commented": 1,
+      "attributed": 2
+    },
+    "mikrotik": {
+      "source": 4,
+      "active": 4,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "mindbox": {
+      "source": 22,
+      "active": 22,
+      "regex_commented": 0,
+      "attributed": 10
+    },
+    "mindgeek": {
+      "source": 47,
+      "active": 47,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "mindgeek-porn": {
+      "source": 46,
+      "active": 46,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "mini": {
+      "source": 214,
+      "active": 214,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "miniso": {
+      "source": 36,
+      "active": 36,
+      "regex_commented": 0,
+      "attributed": 3
+    },
+    "miraheze": {
+      "source": 1,
+      "active": 1,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "missav": {
+      "source": 7,
+      "active": 7,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "misskey": {
+      "source": 34,
+      "active": 34,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "misskey-universe": {
+      "source": 32,
+      "active": 32,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "mit": {
+      "source": 4,
+      "active": 4,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "mixi": {
+      "source": 3,
+      "active": 3,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "mobile01": {
+      "source": 2,
+      "active": 2,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "mocha": {
+      "source": 1,
+      "active": 1,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "modrinth": {
+      "source": 1,
+      "active": 1,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "mogujie": {
+      "source": 3,
+      "active": 3,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "mojang": {
+      "source": 6,
+      "active": 6,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "moji": {
+      "source": 7,
+      "active": 7,
+      "regex_commented": 0,
+      "attributed": 1
+    },
+    "momo": {
+      "source": 4,
+      "active": 4,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "mongodb": {
+      "source": 2,
+      "active": 2,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "monotype": {
+      "source": 14,
+      "active": 14,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "moonvy": {
+      "source": 2,
+      "active": 2,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "morisawa": {
+      "source": 2,
+      "active": 2,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "mortein": {
+      "source": 11,
+      "active": 11,
+      "regex_commented": 0,
+      "attributed": 1
+    },
+    "mosmetro": {
+      "source": 2,
+      "active": 2,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "motorola": {
+      "source": 25,
+      "active": 25,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "movefree": {
+      "source": 7,
+      "active": 7,
+      "regex_commented": 0,
+      "attributed": 1
+    },
+    "moxing": {
+      "source": 2,
+      "active": 2,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "mozilla": {
+      "source": 72,
+      "active": 72,
+      "regex_commented": 0,
+      "attributed": 4
+    },
+    "msi": {
+      "source": 2,
+      "active": 2,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "msn": {
+      "source": 21,
+      "active": 21,
+      "regex_commented": 0,
+      "attributed": 4
+    },
+    "mts-ru": {
+      "source": 15,
+      "active": 15,
+      "regex_commented": 0,
+      "attributed": 2
+    },
+    "mubi": {
+      "source": 2,
+      "active": 2,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "mucinex": {
+      "source": 8,
+      "active": 8,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "mudvod": {
+      "source": 10,
+      "active": 10,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "muji": {
+      "source": 8,
+      "active": 8,
+      "regex_commented": 0,
+      "attributed": 1
+    },
+    "musixmatch": {
+      "source": 2,
+      "active": 2,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "mvideo": {
+      "source": 3,
+      "active": 3,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "mxroute": {
+      "source": 5,
+      "active": 5,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "mydirtyhobby": {
+      "source": 2,
+      "active": 2,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "myfonts": {
+      "source": 2,
+      "active": 2,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "myoffice-ru": {
+      "source": 2,
+      "active": 2,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "myradio": {
+      "source": 2,
+      "active": 2,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "mytvsuper": {
+      "source": 1,
+      "active": 1,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "mzed": {
+      "source": 1,
+      "active": 1,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "n26": {
+      "source": 3,
+      "active": 3,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "n3ro": {
+      "source": 3,
+      "active": 3,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "narwal": {
+      "source": 2,
+      "active": 2,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "nationalgeographic": {
+      "source": 4,
+      "active": 4,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "naver": {
+      "source": 49,
+      "active": 49,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "nbcuniversal": {
+      "source": 33,
+      "active": 33,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "neowin": {
+      "source": 2,
+      "active": 2,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "netcraze": {
+      "source": 5,
+      "active": 5,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "netcup": {
+      "source": 24,
+      "active": 24,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "netease": {
+      "source": 55,
+      "active": 55,
+      "regex_commented": 0,
+      "attributed": 14
+    },
+    "netflav": {
+      "source": 3,
+      "active": 3,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "netflix": {
+      "source": 28,
+      "active": 24,
+      "regex_commented": 4,
+      "attributed": 0
+    },
+    "netlify": {
+      "source": 10,
+      "active": 10,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "neuralink": {
+      "source": 1,
+      "active": 1,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "newegg": {
+      "source": 2,
+      "active": 2,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "newgrounds": {
+      "source": 2,
+      "active": 2,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "newscorp": {
+      "source": 152,
+      "active": 152,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "newsmax": {
+      "source": 4,
+      "active": 4,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "nexitally": {
+      "source": 3,
+      "active": 3,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "nexo": {
+      "source": 2,
+      "active": 2,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "nexon": {
+      "source": 6,
+      "active": 6,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "nexusmods": {
+      "source": 2,
+      "active": 2,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "nga": {
+      "source": 4,
+      "active": 4,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "nginx": {
+      "source": 2,
+      "active": 2,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "ngrok": {
+      "source": 11,
+      "active": 11,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "nhk": {
+      "source": 4,
+      "active": 4,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "nic-ru": {
+      "source": 4,
+      "active": 4,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "nicegram": {
+      "source": 3,
+      "active": 3,
+      "regex_commented": 0,
+      "attributed": 1
+    },
+    "niconico": {
+      "source": 10,
+      "active": 10,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "nike": {
+      "source": 196,
+      "active": 196,
+      "regex_commented": 0,
+      "attributed": 20
+    },
+    "nikkan-gendai": {
+      "source": 2,
+      "active": 2,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "nikke": {
+      "source": 6,
+      "active": 6,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "nikkei": {
+      "source": 6,
+      "active": 6,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "nintendo": {
+      "source": 124,
+      "active": 124,
+      "regex_commented": 0,
+      "attributed": 12
+    },
+    "nist": {
+      "source": 2,
+      "active": 2,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "nixos": {
+      "source": 13,
+      "active": 13,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "nodejs": {
+      "source": 1,
+      "active": 1,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "nodeseek": {
+      "source": 7,
+      "active": 7,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "noip": {
+      "source": 83,
+      "active": 83,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "nordstrom": {
+      "source": 2,
+      "active": 2,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "nordvpn": {
+      "source": 2,
+      "active": 2,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "notion": {
+      "source": 7,
+      "active": 7,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "now": {
+      "source": 6,
+      "active": 6,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "nowcoder": {
+      "source": 4,
+      "active": 4,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "npmjs": {
+      "source": 3,
+      "active": 3,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "nudevista": {
+      "source": 4,
+      "active": 4,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "nurofen": {
+      "source": 28,
+      "active": 28,
+      "regex_commented": 0,
+      "attributed": 2
+    },
+    "nutaku": {
+      "source": 2,
+      "active": 2,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "nvidia": {
+      "source": 66,
+      "active": 66,
+      "regex_commented": 0,
+      "attributed": 4
+    },
+    "nyaa": {
+      "source": 2,
+      "active": 2,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "nypost": {
+      "source": 3,
+      "active": 3,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "nytimes": {
+      "source": 9,
+      "active": 9,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "oan": {
+      "source": 5,
+      "active": 5,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "oculus": {
+      "source": 17,
+      "active": 17,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "ogury": {
+      "source": 3,
+      "active": 3,
+      "regex_commented": 0,
+      "attributed": 3
+    },
+    "ok": {
+      "source": 19,
+      "active": 19,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "okaapps": {
+      "source": 2,
+      "active": 1,
+      "regex_commented": 1,
+      "attributed": 1
+    },
+    "okjike": {
+      "source": 5,
+      "active": 5,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "okko": {
+      "source": 4,
+      "active": 4,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "okx": {
+      "source": 10,
+      "active": 10,
+      "regex_commented": 0,
+      "attributed": 1
+    },
+    "olevod": {
+      "source": 9,
+      "active": 9,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "onedrive": {
+      "source": 19,
+      "active": 19,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "onekey": {
+      "source": 4,
+      "active": 4,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "oneplus": {
+      "source": 8,
+      "active": 8,
+      "regex_commented": 0,
+      "attributed": 1
+    },
+    "ookla-speedtest": {
+      "source": 21,
+      "active": 20,
+      "regex_commented": 1,
+      "attributed": 1
+    },
+    "op": {
+      "source": 2,
+      "active": 2,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "openai": {
+      "source": 25,
+      "active": 24,
+      "regex_commented": 1,
+      "attributed": 4
+    },
+    "opencollective": {
+      "source": 1,
+      "active": 1,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "openjsfoundation": {
+      "source": 13,
+      "active": 13,
+      "regex_commented": 0,
+      "attributed": 1
+    },
+    "openrec": {
+      "source": 2,
+      "active": 2,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "opensourceinsights": {
+      "source": 4,
+      "active": 4,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "openspeedtest": {
+      "source": 4,
+      "active": 4,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "openstreetmap": {
+      "source": 9,
+      "active": 9,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "openweather": {
+      "source": 2,
+      "active": 2,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "openwrt": {
+      "source": 2,
+      "active": 2,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "openx": {
+      "source": 5,
+      "active": 5,
+      "regex_commented": 0,
+      "attributed": 5
+    },
+    "oppo": {
+      "source": 46,
+      "active": 46,
+      "regex_commented": 0,
+      "attributed": 1
+    },
+    "oracle": {
+      "source": 19,
+      "active": 19,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "oreilly": {
+      "source": 6,
+      "active": 6,
+      "regex_commented": 0,
+      "attributed": 1
+    },
+    "organicmaps": {
+      "source": 2,
+      "active": 2,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "origin": {
+      "source": 9,
+      "active": 9,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "oschina": {
+      "source": 4,
+      "active": 4,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "oskelly": {
+      "source": 2,
+      "active": 2,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "osu": {
+      "source": 9,
+      "active": 9,
+      "regex_commented": 0,
+      "attributed": 1
+    },
+    "otpbank": {
+      "source": 12,
+      "active": 12,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "oup": {
+      "source": 29,
+      "active": 29,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "overclockers-ru": {
+      "source": 12,
+      "active": 12,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "ozon": {
+      "source": 63,
+      "active": 63,
+      "regex_commented": 0,
+      "attributed": 18
+    },
+    "pagecdn": {
+      "source": 2,
+      "active": 2,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "panasonic": {
+      "source": 5,
+      "active": 5,
+      "regex_commented": 0,
+      "attributed": 1
+    },
+    "pandanet": {
+      "source": 2,
+      "active": 2,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "paofuyun": {
+      "source": 2,
+      "active": 2,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "paskoocheh": {
+      "source": 1,
+      "active": 1,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "pastebin": {
+      "source": 1,
+      "active": 1,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "patreon": {
+      "source": 4,
+      "active": 4,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "pawchive": {
+      "source": 2,
+      "active": 2,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "paypal": {
+      "source": 245,
+      "active": 245,
+      "regex_commented": 0,
+      "attributed": 13
+    },
+    "pbs": {
+      "source": 1,
+      "active": 1,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "pccw": {
+      "source": 31,
+      "active": 30,
+      "regex_commented": 1,
+      "attributed": 0
+    },
+    "pchome": {
+      "source": 13,
+      "active": 13,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "pearson": {
+      "source": 93,
+      "active": 93,
+      "regex_commented": 0,
+      "attributed": 1
+    },
+    "peppy": {
+      "source": 10,
+      "active": 10,
+      "regex_commented": 0,
+      "attributed": 1
+    },
+    "perl": {
+      "source": 5,
+      "active": 5,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "perplexity": {
+      "source": 5,
+      "active": 5,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "petrochina": {
+      "source": 4,
+      "active": 4,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "pgyer": {
+      "source": 3,
+      "active": 3,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "phoenix": {
+      "source": 6,
+      "active": 6,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "picacg": {
+      "source": 13,
+      "active": 13,
+      "regex_commented": 0,
+      "attributed": 2
+    },
+    "picsee": {
+      "source": 6,
+      "active": 6,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "pikpak": {
+      "source": 7,
+      "active": 7,
+      "regex_commented": 0,
+      "attributed": 1
+    },
+    "pinduoduo": {
+      "source": 7,
+      "active": 7,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "pingan": {
+      "source": 19,
+      "active": 19,
+      "regex_commented": 0,
+      "attributed": 1
+    },
+    "pingcap": {
+      "source": 7,
+      "active": 7,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "pinggy": {
+      "source": 2,
+      "active": 2,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "pingpe": {
+      "source": 1,
+      "active": 1,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "pingsx": {
+      "source": 2,
+      "active": 2,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "pinkcore": {
+      "source": 2,
+      "active": 2,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "pinterest": {
+      "source": 52,
+      "active": 52,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "piratebay": {
+      "source": 4,
+      "active": 4,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "pixhost": {
+      "source": 1,
+      "active": 1,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "pixiv": {
+      "source": 11,
+      "active": 11,
+      "regex_commented": 0,
+      "attributed": 1
+    },
+    "pixnet": {
+      "source": 9,
+      "active": 9,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "playboy": {
+      "source": 3,
+      "active": 3,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "playcover": {
+      "source": 2,
+      "active": 2,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "playstation": {
+      "source": 5,
+      "active": 5,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "plex": {
+      "source": 4,
+      "active": 4,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "plutotv": {
+      "source": 2,
+      "active": 2,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "pocketcasts": {
+      "source": 2,
+      "active": 2,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "poe": {
+      "source": 2,
+      "active": 2,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "polocloud": {
+      "source": 2,
+      "active": 2,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "polymer": {
+      "source": 2,
+      "active": 2,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "polyu": {
+      "source": 5,
+      "active": 5,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "polyv": {
+      "source": 2,
+      "active": 2,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "pornhub": {
+      "source": 9,
+      "active": 9,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "pornpros": {
+      "source": 2,
+      "active": 2,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "positive-technologies": {
+      "source": 3,
+      "active": 3,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "postimages": {
+      "source": 2,
+      "active": 2,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "pptv": {
+      "source": 3,
+      "active": 3,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "primevideo": {
+      "source": 24,
+      "active": 24,
+      "regex_commented": 0,
+      "attributed": 2
+    },
+    "private": {
+      "source": 133,
+      "active": 132,
+      "regex_commented": 1,
+      "attributed": 0
+    },
+    "progress": {
+      "source": 6,
+      "active": 6,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "projectmoon": {
+      "source": 4,
+      "active": 4,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "projectpoi": {
+      "source": 4,
+      "active": 4,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "projectsekai": {
+      "source": 2,
+      "active": 2,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "proquest": {
+      "source": 2,
+      "active": 2,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "protonmail": {
+      "source": 9,
+      "active": 9,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "pstorage": {
+      "source": 1,
+      "active": 1,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "ptt": {
+      "source": 3,
+      "active": 3,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "pubg": {
+      "source": 4,
+      "active": 4,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "pubmatic": {
+      "source": 2,
+      "active": 2,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "pugpig": {
+      "source": 3,
+      "active": 3,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "purikonejp": {
+      "source": 4,
+      "active": 4,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "python": {
+      "source": 6,
+      "active": 6,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "qcc": {
+      "source": 2,
+      "active": 2,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "qcloud": {
+      "source": 347,
+      "active": 347,
+      "regex_commented": 0,
+      "attributed": 63
+    },
+    "qianxin": {
+      "source": 7,
+      "active": 7,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "qihoo360": {
+      "source": 116,
+      "active": 116,
+      "regex_commented": 0,
+      "attributed": 10
+    },
+    "qimao": {
+      "source": 6,
+      "active": 6,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "qingcloud": {
+      "source": 6,
+      "active": 6,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "qingtingfm": {
+      "source": 2,
+      "active": 2,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "qiniu": {
+      "source": 10,
+      "active": 10,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "qixin": {
+      "source": 1,
+      "active": 1,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "qnap": {
+      "source": 8,
+      "active": 8,
+      "regex_commented": 0,
+      "attributed": 4
+    },
+    "qt": {
+      "source": 2,
+      "active": 2,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "qualcomm": {
+      "source": 49,
+      "active": 49,
+      "regex_commented": 0,
+      "attributed": 6
+    },
+    "quantil": {
+      "source": 1,
+      "active": 1,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "quip": {
+      "source": 3,
+      "active": 3,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "quora": {
+      "source": 6,
+      "active": 6,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "qwant": {
+      "source": 4,
+      "active": 4,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "qweather": {
+      "source": 5,
+      "active": 5,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "radiko": {
+      "source": 3,
+      "active": 3,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "raiffeisenbank": {
+      "source": 16,
+      "active": 16,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "rakuten": {
+      "source": 30,
+      "active": 30,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "rarbg": {
+      "source": 18,
+      "active": 18,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "razer": {
+      "source": 9,
+      "active": 9,
+      "regex_commented": 0,
+      "attributed": 3
+    },
+    "rb": {
+      "source": 457,
+      "active": 457,
+      "regex_commented": 0,
+      "attributed": 28
+    },
+    "reabble": {
+      "source": 2,
+      "active": 2,
+      "regex_commented": 0,
+      "attributed": 1
+    },
+    "readthedocs": {
+      "source": 4,
+      "active": 4,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "reagroup": {
+      "source": 32,
+      "active": 32,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "realclear": {
+      "source": 17,
+      "active": 17,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "realitykings": {
+      "source": 2,
+      "active": 2,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "realtype": {
+      "source": 2,
+      "active": 2,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "rebrandly": {
+      "source": 2,
+      "active": 2,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "reddit": {
+      "source": 12,
+      "active": 12,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "redhat": {
+      "source": 2,
+      "active": 2,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "redis": {
+      "source": 2,
+      "active": 2,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "redotpay": {
+      "source": 5,
+      "active": 5,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "redtube": {
+      "source": 5,
+      "active": 5,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "regru": {
+      "source": 3,
+      "active": 3,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "remnawave": {
+      "source": 5,
+      "active": 5,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "renren": {
+      "source": 2,
+      "active": 2,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "reurl": {
+      "source": 1,
+      "active": 1,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "reuters": {
+      "source": 4,
+      "active": 4,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "rferl": {
+      "source": 30,
+      "active": 30,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "riot": {
+      "source": 54,
+      "active": 54,
+      "regex_commented": 0,
+      "attributed": 2
+    },
+    "roblox": {
+      "source": 51,
+      "active": 51,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "rockstar": {
+      "source": 7,
+      "active": 7,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "roku": {
+      "source": 6,
+      "active": 6,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "rossiyasegodnya": {
+      "source": 17,
+      "active": 17,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "rostelecom": {
+      "source": 13,
+      "active": 13,
+      "regex_commented": 0,
+      "attributed": 1
+    },
+    "rsshub": {
+      "source": 1,
+      "active": 1,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "rsshub-3rd": {
+      "source": 19,
+      "active": 19,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "rt": {
+      "source": 112,
+      "active": 112,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "rthk": {
+      "source": 2,
+      "active": 2,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "ruanmei": {
+      "source": 9,
+      "active": 9,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "ruby": {
+      "source": 2,
+      "active": 2,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "rubychina": {
+      "source": 2,
+      "active": 2,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "ruleoflaw": {
+      "source": 2,
+      "active": 2,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "rumble": {
+      "source": 2,
+      "active": 2,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "rust": {
+      "source": 4,
+      "active": 4,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "ruten": {
+      "source": 2,
+      "active": 2,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "rutracker": {
+      "source": 9,
+      "active": 9,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "rutube": {
+      "source": 4,
+      "active": 4,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "safepal": {
+      "source": 2,
+      "active": 2,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "sakurafrp": {
+      "source": 58,
+      "active": 58,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "salesforce": {
+      "source": 41,
+      "active": 41,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "samsung": {
+      "source": 27,
+      "active": 27,
+      "regex_commented": 0,
+      "attributed": 6
+    },
+    "sankei": {
+      "source": 30,
+      "active": 30,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "sb": {
+      "source": 8,
+      "active": 8,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "sber": {
+      "source": 100,
+      "active": 100,
+      "regex_commented": 0,
+      "attributed": 9
+    },
+    "sberbank": {
+      "source": 18,
+      "active": 18,
+      "regex_commented": 0,
+      "attributed": 3
+    },
+    "scala": {
+      "source": 2,
+      "active": 2,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "scaleflex": {
+      "source": 3,
+      "active": 3,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "scenesource": {
+      "source": 3,
+      "active": 3,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "schoopia": {
+      "source": 2,
+      "active": 2,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "schwab": {
+      "source": 9,
+      "active": 9,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "sci": {
+      "source": 2,
+      "active": 2,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "sci-hub": {
+      "source": 6,
+      "active": 6,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "sciencedirect": {
+      "source": 2,
+      "active": 2,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "scmp": {
+      "source": 2,
+      "active": 2,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "scp": {
+      "source": 3,
+      "active": 3,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "seasun": {
+      "source": 8,
+      "active": 8,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "secom": {
+      "source": 3,
+      "active": 3,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "sectigo": {
+      "source": 21,
+      "active": 21,
+      "regex_commented": 0,
+      "attributed": 5
+    },
+    "segment": {
+      "source": 4,
+      "active": 4,
+      "regex_commented": 0,
+      "attributed": 4
+    },
+    "segmentfault": {
+      "source": 2,
+      "active": 2,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "sehuatang": {
+      "source": 2,
+      "active": 2,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "selectel": {
+      "source": 24,
+      "active": 24,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "sentry": {
+      "source": 4,
+      "active": 4,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "servicepipe": {
+      "source": 2,
+      "active": 2,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "setapp": {
+      "source": 1,
+      "active": 1,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "setn": {
+      "source": 2,
+      "active": 2,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "sf-express": {
+      "source": 15,
+      "active": 15,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "shadowsockscom": {
+      "source": 2,
+      "active": 2,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "shanbay": {
+      "source": 2,
+      "active": 2,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "sharepoint": {
+      "source": 3,
+      "active": 3,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "sharethis": {
+      "source": 1,
+      "active": 1,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "shireyishunjian": {
+      "source": 2,
+      "active": 2,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "shopee": {
+      "source": 21,
+      "active": 21,
+      "regex_commented": 0,
+      "attributed": 2
+    },
+    "shopify": {
+      "source": 8,
+      "active": 8,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "shorturl": {
+      "source": 1,
+      "active": 1,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "showtimeanytime": {
+      "source": 2,
+      "active": 2,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "shuqi": {
+      "source": 11,
+      "active": 11,
+      "regex_commented": 0,
+      "attributed": 1
+    },
+    "signal": {
+      "source": 8,
+      "active": 8,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "sina": {
+      "source": 58,
+      "active": 58,
+      "regex_commented": 0,
+      "attributed": 31
+    },
+    "singtaonewscorp": {
+      "source": 18,
+      "active": 18,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "sinopec": {
+      "source": 5,
+      "active": 5,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "sitepoint": {
+      "source": 1,
+      "active": 1,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "skillshare": {
+      "source": 1,
+      "active": 1,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "sky": {
+      "source": 13,
+      "active": 13,
+      "regex_commented": 0,
+      "attributed": 1
+    },
+    "skyeng": {
+      "source": 2,
+      "active": 2,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "skyperfect": {
+      "source": 7,
+      "active": 7,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "skyworth": {
+      "source": 7,
+      "active": 7,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "slack": {
+      "source": 11,
+      "active": 11,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "slideshare": {
+      "source": 3,
+      "active": 3,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "sling": {
+      "source": 5,
+      "active": 5,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "smartone": {
+      "source": 15,
+      "active": 15,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "smena": {
+      "source": 1,
+      "active": 1,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "smtiaojiaoshi": {
+      "source": 2,
+      "active": 2,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "smzdm": {
+      "source": 4,
+      "active": 4,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "snap": {
+      "source": 9,
+      "active": 9,
+      "regex_commented": 0,
+      "attributed": 1
+    },
+    "snapcraft": {
+      "source": 2,
+      "active": 2,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "snapp": {
+      "source": 18,
+      "active": 18,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "snk": {
+      "source": 4,
+      "active": 4,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "snodehome": {
+      "source": 3,
+      "active": 3,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "softbank": {
+      "source": 20,
+      "active": 20,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "softether": {
+      "source": 2,
+      "active": 2,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "sogou": {
+      "source": 40,
+      "active": 40,
+      "regex_commented": 0,
+      "attributed": 8
+    },
+    "sohu": {
+      "source": 34,
+      "active": 34,
+      "regex_commented": 0,
+      "attributed": 16
+    },
+    "sokolov": {
+      "source": 2,
+      "active": 2,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "sonemic": {
+      "source": 6,
+      "active": 6,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "sony": {
+      "source": 120,
+      "active": 120,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "sonypictures": {
+      "source": 14,
+      "active": 14,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "soundcloud": {
+      "source": 3,
+      "active": 3,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "soundofhope": {
+      "source": 8,
+      "active": 8,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "sourceforge": {
+      "source": 4,
+      "active": 4,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "sourcehut": {
+      "source": 2,
+      "active": 2,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "soyjakparty": {
+      "source": 2,
+      "active": 2,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "spacemail": {
+      "source": 1,
+      "active": 1,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "spaceship": {
+      "source": 2,
+      "active": 2,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "spacex": {
+      "source": 2,
+      "active": 2,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "spankbang": {
+      "source": 3,
+      "active": 3,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "speedtest": {
+      "source": 21,
+      "active": 20,
+      "regex_commented": 1,
+      "attributed": 1
+    },
+    "spiceworks": {
+      "source": 2,
+      "active": 2,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "spotify": {
+      "source": 28,
+      "active": 28,
+      "regex_commented": 0,
+      "attributed": 3
+    },
+    "springer": {
+      "source": 5,
+      "active": 5,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "squareup": {
+      "source": 12,
+      "active": 12,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "squirrelvpn": {
+      "source": 2,
+      "active": 2,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "sslcom": {
+      "source": 2,
+      "active": 2,
+      "regex_commented": 0,
+      "attributed": 1
+    },
+    "ssrcloud": {
+      "source": 3,
+      "active": 3,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "st": {
+      "source": 2,
+      "active": 2,
+      "regex_commented": 0,
+      "attributed": 1
+    },
+    "stackexchange": {
+      "source": 25,
+      "active": 25,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "stackpath": {
+      "source": 2,
+      "active": 2,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "stage1st": {
+      "source": 2,
+      "active": 2,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "standardchartered": {
+      "source": 4,
+      "active": 4,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "starbucks": {
+      "source": 67,
+      "active": 67,
+      "regex_commented": 0,
+      "attributed": 1
+    },
+    "starfieldtech": {
+      "source": 1,
+      "active": 1,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "starplus": {
+      "source": 6,
+      "active": 6,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "startpage": {
+      "source": 2,
+      "active": 2,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "starworld": {
+      "source": 25,
+      "active": 25,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "staticfile": {
+      "source": 2,
+      "active": 2,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "steam": {
+      "source": 61,
+      "active": 61,
+      "regex_commented": 0,
+      "attributed": 19
+    },
+    "steaminventoryhelper": {
+      "source": 3,
+      "active": 3,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "steamunlocked": {
+      "source": 1,
+      "active": 1,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "steemit": {
+      "source": 1,
+      "active": 1,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "sto-express": {
+      "source": 6,
+      "active": 6,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "straitsx": {
+      "source": 3,
+      "active": 3,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "streamable": {
+      "source": 2,
+      "active": 2,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "strepsils": {
+      "source": 33,
+      "active": 33,
+      "regex_commented": 0,
+      "attributed": 2
+    },
+    "strikingly": {
+      "source": 3,
+      "active": 3,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "stripe": {
+      "source": 8,
+      "active": 8,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "subscene": {
+      "source": 2,
+      "active": 2,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "suishouji": {
+      "source": 5,
+      "active": 5,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "sumkoo": {
+      "source": 10,
+      "active": 10,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "suning": {
+      "source": 6,
+      "active": 6,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "supercell": {
+      "source": 23,
+      "active": 23,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "supersonic": {
+      "source": 4,
+      "active": 4,
+      "regex_commented": 0,
+      "attributed": 4
+    },
+    "surflite": {
+      "source": 2,
+      "active": 2,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "suruga-ya": {
+      "source": 2,
+      "active": 2,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "svp": {
+      "source": 1,
+      "active": 1,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "swag": {
+      "source": 3,
+      "active": 3,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "swift": {
+      "source": 4,
+      "active": 4,
+      "regex_commented": 0,
+      "attributed": 2
+    },
+    "swisssign": {
+      "source": 31,
+      "active": 31,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "sxl": {
+      "source": 4,
+      "active": 4,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "symantec": {
+      "source": 2,
+      "active": 2,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "symantec-pki": {
+      "source": 5,
+      "active": 5,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "synology": {
+      "source": 20,
+      "active": 20,
+      "regex_commented": 0,
+      "attributed": 2
+    },
+    "t2-ru": {
+      "source": 3,
+      "active": 3,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "taboola": {
+      "source": 1,
+      "active": 1,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "taihe": {
+      "source": 6,
+      "active": 6,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "taikang": {
+      "source": 4,
+      "active": 4,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "tailscale": {
+      "source": 3,
+      "active": 3,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "take-two": {
+      "source": 17,
+      "active": 17,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "talkatone": {
+      "source": 9,
+      "active": 9,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "taomee": {
+      "source": 2,
+      "active": 2,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "taptap": {
+      "source": 7,
+      "active": 7,
+      "regex_commented": 0,
+      "attributed": 1
+    },
+    "target": {
+      "source": 3,
+      "active": 3,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "taylorfrancis": {
+      "source": 4,
+      "active": 4,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "tbank-ru": {
+      "source": 112,
+      "active": 112,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "tcl": {
+      "source": 25,
+      "active": 25,
+      "regex_commented": 0,
+      "attributed": 19
+    },
+    "teambition": {
+      "source": 3,
+      "active": 3,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "teamspeak": {
+      "source": 3,
+      "active": 3,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "teamviewer": {
+      "source": 5,
+      "active": 5,
+      "regex_commented": 0,
+      "attributed": 1
+    },
+    "technogym": {
+      "source": 8,
+      "active": 8,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "techpowerup": {
+      "source": 2,
+      "active": 2,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "techtimes": {
+      "source": 1,
+      "active": 1,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "ted": {
+      "source": 2,
+      "active": 2,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "telegram": {
+      "source": 21,
+      "active": 21,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "telekom": {
+      "source": 3,
+      "active": 3,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "temp-mail": {
+      "source": 1,
+      "active": 1,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "tencent": {
+      "source": 689,
+      "active": 689,
+      "regex_commented": 0,
+      "attributed": 145
+    },
+    "tencent-dev": {
+      "source": 16,
+      "active": 16,
+      "regex_commented": 0,
+      "attributed": 1
+    },
+    "tencent-games": {
+      "source": 87,
+      "active": 87,
+      "regex_commented": 0,
+      "attributed": 3
+    },
+    "tencent-tme": {
+      "source": 45,
+      "active": 45,
+      "regex_commented": 0,
+      "attributed": 13
+    },
+    "tendcloud": {
+      "source": 5,
+      "active": 5,
+      "regex_commented": 0,
+      "attributed": 1
+    },
+    "terabox": {
+      "source": 7,
+      "active": 7,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "termux": {
+      "source": 3,
+      "active": 3,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "tesla": {
+      "source": 11,
+      "active": 11,
+      "regex_commented": 0,
+      "attributed": 4
+    },
+    "test": {
+      "source": 1,
+      "active": 1,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "test-ipv6": {
+      "source": 36,
+      "active": 36,
+      "regex_commented": 0,
+      "attributed": 1
+    },
+    "tex": {
+      "source": 4,
+      "active": 4,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "tgbus": {
+      "source": 1,
+      "active": 1,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "theboringcompany": {
+      "source": 1,
+      "active": 1,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "theguardian": {
+      "source": 9,
+      "active": 9,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "theinitium": {
+      "source": 2,
+      "active": 2,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "thelinuxfoundation": {
+      "source": 17,
+      "active": 17,
+      "regex_commented": 0,
+      "attributed": 1
+    },
+    "theporndude": {
+      "source": 7,
+      "active": 7,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "thescoregroup": {
+      "source": 111,
+      "active": 111,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "thesun": {
+      "source": 7,
+      "active": 7,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "thetimes": {
+      "source": 9,
+      "active": 9,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "thetype": {
+      "source": 3,
+      "active": 3,
+      "regex_commented": 0,
+      "attributed": 1
+    },
+    "thomsonreuters": {
+      "source": 32,
+      "active": 32,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "threads": {
+      "source": 2,
+      "active": 2,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "tiancity": {
+      "source": 2,
+      "active": 2,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "tianyancha": {
+      "source": 2,
+      "active": 2,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "tidal": {
+      "source": 3,
+      "active": 3,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "tidelift": {
+      "source": 1,
+      "active": 1,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "tiktok": {
+      "source": 40,
+      "active": 40,
+      "regex_commented": 0,
+      "attributed": 40
+    },
+    "tilda": {
+      "source": 6,
+      "active": 6,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "timeweb": {
+      "source": 5,
+      "active": 5,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "tinyurl": {
+      "source": 1,
+      "active": 1,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "tld-!cn": {
+      "source": 817,
+      "active": 817,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "tld-cn": {
+      "source": 48,
+      "active": 48,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "tld-opennic": {
+      "source": 28,
+      "active": 28,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "tld-ru": {
+      "source": 11,
+      "active": 11,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "tmdb": {
+      "source": 4,
+      "active": 4,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "tmtpost": {
+      "source": 8,
+      "active": 8,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "tokyo-sports": {
+      "source": 2,
+      "active": 2,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "tokyo-toshokan": {
+      "source": 3,
+      "active": 3,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "tonec": {
+      "source": 3,
+      "active": 3,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "tongcheng": {
+      "source": 8,
+      "active": 8,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "tongfang": {
+      "source": 3,
+      "active": 3,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "tor": {
+      "source": 3,
+      "active": 3,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "torproject": {
+      "source": 1,
+      "active": 1,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "tracker": {
+      "source": 245,
+      "active": 245,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "trackernetwork": {
+      "source": 3,
+      "active": 3,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "trae": {
+      "source": 12,
+      "active": 12,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "translatewiki": {
+      "source": 2,
+      "active": 2,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "transtelecom": {
+      "source": 8,
+      "active": 8,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "trello": {
+      "source": 2,
+      "active": 2,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "trustasia": {
+      "source": 11,
+      "active": 11,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "trustwallet": {
+      "source": 1,
+      "active": 1,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "trustwave": {
+      "source": 1,
+      "active": 1,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "truyen-hentai": {
+      "source": 3,
+      "active": 3,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "tsquare": {
+      "source": 1,
+      "active": 1,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "tube8": {
+      "source": 2,
+      "active": 2,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "tubi": {
+      "source": 4,
+      "active": 4,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "tumblr": {
+      "source": 1,
+      "active": 1,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "tutanota": {
+      "source": 6,
+      "active": 6,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "tvb": {
+      "source": 14,
+      "active": 14,
+      "regex_commented": 0,
+      "attributed": 1
+    },
+    "tvdb": {
+      "source": 1,
+      "active": 1,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "tver": {
+      "source": 5,
+      "active": 5,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "twca": {
+      "source": 1,
+      "active": 1,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "twilio": {
+      "source": 3,
+      "active": 3,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "twitch": {
+      "source": 35,
+      "active": 35,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "twitter": {
+      "source": 24,
+      "active": 24,
+      "regex_commented": 0,
+      "attributed": 1
+    },
+    "typekit": {
+      "source": 2,
+      "active": 2,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "typenetwork": {
+      "source": 1,
+      "active": 1,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "typography": {
+      "source": 1,
+      "active": 1,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "uber": {
+      "source": 3,
+      "active": 3,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "ubiquiti": {
+      "source": 13,
+      "active": 13,
+      "regex_commented": 0,
+      "attributed": 7
+    },
+    "ubisoft": {
+      "source": 31,
+      "active": 31,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "ubuntu": {
+      "source": 4,
+      "active": 4,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "ubuntukylin": {
+      "source": 2,
+      "active": 2,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "uc": {
+      "source": 9,
+      "active": 9,
+      "regex_commented": 0,
+      "attributed": 2
+    },
+    "ucloud": {
+      "source": 54,
+      "active": 54,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "ucoz": {
+      "source": 37,
+      "active": 37,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "udacity": {
+      "source": 1,
+      "active": 1,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "udemy": {
+      "source": 2,
+      "active": 2,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "udn": {
+      "source": 4,
+      "active": 4,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "umeng": {
+      "source": 32,
+      "active": 32,
+      "regex_commented": 0,
+      "attributed": 22
+    },
+    "unext": {
+      "source": 4,
+      "active": 4,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "unionpay": {
+      "source": 14,
+      "active": 14,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "unity": {
+      "source": 11,
+      "active": 11,
+      "regex_commented": 0,
+      "attributed": 8
+    },
+    "unitychina": {
+      "source": 9,
+      "active": 9,
+      "regex_commented": 0,
+      "attributed": 5
+    },
+    "uoliv": {
+      "source": 4,
+      "active": 4,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "upai": {
+      "source": 6,
+      "active": 6,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "usersdrive": {
+      "source": 2,
+      "active": 2,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "uu-chat": {
+      "source": 22,
+      "active": 22,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "v2ray": {
+      "source": 3,
+      "active": 3,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "v8": {
+      "source": 2,
+      "active": 2,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "vancl": {
+      "source": 3,
+      "active": 3,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "vanish": {
+      "source": 47,
+      "active": 47,
+      "regex_commented": 0,
+      "attributed": 1
+    },
+    "vaptcha": {
+      "source": 2,
+      "active": 2,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "vatsim": {
+      "source": 25,
+      "active": 25,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "veet": {
+      "source": 45,
+      "active": 45,
+      "regex_commented": 0,
+      "attributed": 2
+    },
+    "vercel": {
+      "source": 27,
+      "active": 27,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "verisign": {
+      "source": 33,
+      "active": 33,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "verisign-pki": {
+      "source": 50,
+      "active": 50,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "verizon": {
+      "source": 15,
+      "active": 15,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "vgtime": {
+      "source": 1,
+      "active": 1,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "viber": {
+      "source": 6,
+      "active": 6,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "vilavpn": {
+      "source": 9,
+      "active": 9,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "vimeo": {
+      "source": 17,
+      "active": 16,
+      "regex_commented": 1,
+      "attributed": 0
+    },
+    "visa": {
+      "source": 160,
+      "active": 160,
+      "regex_commented": 0,
+      "attributed": 9
+    },
+    "visualarts": {
+      "source": 14,
+      "active": 14,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "viu": {
+      "source": 7,
+      "active": 6,
+      "regex_commented": 1,
+      "attributed": 0
+    },
+    "vivo": {
+      "source": 8,
+      "active": 8,
+      "regex_commented": 0,
+      "attributed": 1
+    },
+    "vixengroup": {
+      "source": 9,
+      "active": 9,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "vk": {
+      "source": 52,
+      "active": 52,
+      "regex_commented": 0,
+      "attributed": 15
+    },
+    "vmware": {
+      "source": 104,
+      "active": 104,
+      "regex_commented": 0,
+      "attributed": 1
+    },
+    "voanews": {
+      "source": 48,
+      "active": 48,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "vodafone": {
+      "source": 11,
+      "active": 11,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "vokino": {
+      "source": 27,
+      "active": 27,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "volcengine": {
+      "source": 279,
+      "active": 279,
+      "regex_commented": 0,
+      "attributed": 1
+    },
+    "volmoe": {
+      "source": 2,
+      "active": 2,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "volvo": {
+      "source": 211,
+      "active": 211,
+      "regex_commented": 0,
+      "attributed": 6
+    },
+    "voxmedia": {
+      "source": 16,
+      "active": 16,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "vpngate": {
+      "source": 3,
+      "active": 3,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "vrcdn": {
+      "source": 3,
+      "active": 3,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "vrchat": {
+      "source": 3,
+      "active": 3,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "vrzwk": {
+      "source": 4,
+      "active": 4,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "vultr": {
+      "source": 1,
+      "active": 1,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "w3schools": {
+      "source": 1,
+      "active": 1,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "wallhaven": {
+      "source": 2,
+      "active": 2,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "walmart": {
+      "source": 10,
+      "active": 10,
+      "regex_commented": 0,
+      "attributed": 1
+    },
+    "wanfang": {
+      "source": 2,
+      "active": 2,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "wangsu": {
+      "source": 29,
+      "active": 29,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "wanmei": {
+      "source": 14,
+      "active": 14,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "wantmedia": {
+      "source": 14,
+      "active": 14,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "wargaming": {
+      "source": 12,
+      "active": 12,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "wasu": {
+      "source": 6,
+      "active": 6,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "watchout": {
+      "source": 2,
+      "active": 2,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "wbgames": {
+      "source": 6,
+      "active": 6,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "weathercn": {
+      "source": 5,
+      "active": 5,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "webex": {
+      "source": 16,
+      "active": 16,
+      "regex_commented": 0,
+      "attributed": 1
+    },
+    "webflow": {
+      "source": 4,
+      "active": 4,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "webnovel": {
+      "source": 1,
+      "active": 1,
+      "regex_commented": 0,
+      "attributed": 1
+    },
+    "webtype": {
+      "source": 1,
+      "active": 1,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "weiphone": {
+      "source": 4,
+      "active": 4,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "wenshushu": {
+      "source": 12,
+      "active": 12,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "westerndigital": {
+      "source": 23,
+      "active": 23,
+      "regex_commented": 0,
+      "attributed": 1
+    },
+    "whatsapp": {
+      "source": 11,
+      "active": 11,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "wholefoodsmarket": {
+      "source": 7,
+      "active": 7,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "whoosh": {
+      "source": 2,
+      "active": 2,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "wikidot": {
+      "source": 2,
+      "active": 2,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "wikihow": {
+      "source": 1,
+      "active": 1,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "wikimedia": {
+      "source": 18,
+      "active": 18,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "wildberries": {
+      "source": 114,
+      "active": 114,
+      "regex_commented": 0,
+      "attributed": 15
+    },
+    "win-extra": {
+      "source": 355,
+      "active": 355,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "win-spy": {
+      "source": 327,
+      "active": 327,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "win-update": {
+      "source": 364,
+      "active": 364,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "windsurf": {
+      "source": 4,
+      "active": 4,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "windy": {
+      "source": 1,
+      "active": 1,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "wink": {
+      "source": 5,
+      "active": 5,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "winline": {
+      "source": 3,
+      "active": 3,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "wise": {
+      "source": 2,
+      "active": 2,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "wisekey": {
+      "source": 4,
+      "active": 4,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "wish": {
+      "source": 1,
+      "active": 1,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "wistia": {
+      "source": 3,
+      "active": 3,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "wiwide": {
+      "source": 2,
+      "active": 2,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "wix": {
+      "source": 9,
+      "active": 9,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "wjx": {
+      "source": 4,
+      "active": 4,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "wolai": {
+      "source": 3,
+      "active": 3,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "woolite": {
+      "source": 7,
+      "active": 7,
+      "regex_commented": 0,
+      "attributed": 2
+    },
+    "wordpress": {
+      "source": 10,
+      "active": 10,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "wps": {
+      "source": 13,
+      "active": 13,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "wsj": {
+      "source": 13,
+      "active": 13,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "wwe": {
+      "source": 2,
+      "active": 2,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "wynd": {
+      "source": 2,
+      "active": 2,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "x": {
+      "source": 28,
+      "active": 28,
+      "regex_commented": 0,
+      "attributed": 1
+    },
+    "x5": {
+      "source": 35,
+      "active": 35,
+      "regex_commented": 0,
+      "attributed": 3
+    },
+    "xai": {
+      "source": 5,
+      "active": 5,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "xbox": {
+      "source": 42,
+      "active": 42,
+      "regex_commented": 0,
+      "attributed": 1
+    },
+    "xd": {
+      "source": 12,
+      "active": 12,
+      "regex_commented": 0,
+      "attributed": 1
+    },
+    "xda": {
+      "source": 4,
+      "active": 4,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "xdty": {
+      "source": 1,
+      "active": 1,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "xedge": {
+      "source": 4,
+      "active": 4,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "xhamster": {
+      "source": 19,
+      "active": 19,
+      "regex_commented": 0,
+      "attributed": 1
+    },
+    "xiaoheihe": {
+      "source": 8,
+      "active": 8,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "xiaohongshu": {
+      "source": 12,
+      "active": 12,
+      "regex_commented": 0,
+      "attributed": 3
+    },
+    "xiaomi": {
+      "source": 72,
+      "active": 72,
+      "regex_commented": 0,
+      "attributed": 23
+    },
+    "xiaomi-ai": {
+      "source": 3,
+      "active": 3,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "xiaomi-iot": {
+      "source": 4,
+      "active": 4,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "xiaoyuzhou": {
+      "source": 5,
+      "active": 5,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "ximalaya": {
+      "source": 5,
+      "active": 5,
+      "regex_commented": 0,
+      "attributed": 3
+    },
+    "xingkongwuxianmedia": {
+      "source": 19,
+      "active": 19,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "xingrz": {
+      "source": 1,
+      "active": 1,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "xnxx": {
+      "source": 5,
+      "active": 5,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "xtom": {
+      "source": 12,
+      "active": 12,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "xueersi": {
+      "source": 15,
+      "active": 15,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "xueqiu": {
+      "source": 5,
+      "active": 5,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "xunlei": {
+      "source": 13,
+      "active": 13,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "xvideos": {
+      "source": 5,
+      "active": 5,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "yahoo": {
+      "source": 178,
+      "active": 178,
+      "regex_commented": 0,
+      "attributed": 5
+    },
+    "yandex": {
+      "source": 155,
+      "active": 155,
+      "regex_commented": 0,
+      "attributed": 42
+    },
+    "ycombinator": {
+      "source": 2,
+      "active": 2,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "ymtc": {
+      "source": 3,
+      "active": 3,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "ynet": {
+      "source": 3,
+      "active": 3,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "ynoproject": {
+      "source": 1,
+      "active": 1,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "yokaverse": {
+      "source": 9,
+      "active": 9,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "yomiuri": {
+      "source": 13,
+      "active": 13,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "yostar": {
+      "source": 9,
+      "active": 9,
+      "regex_commented": 0,
+      "attributed": 1
+    },
+    "youjizz": {
+      "source": 2,
+      "active": 2,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "youku": {
+      "source": 31,
+      "active": 31,
+      "regex_commented": 0,
+      "attributed": 23
+    },
+    "youmind": {
+      "source": 3,
+      "active": 3,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "youporn": {
+      "source": 8,
+      "active": 8,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "youquan": {
+      "source": 10,
+      "active": 10,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "youtube": {
+      "source": 178,
+      "active": 178,
+      "regex_commented": 0,
+      "attributed": 2
+    },
+    "youzan": {
+      "source": 7,
+      "active": 7,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "yto-express": {
+      "source": 43,
+      "active": 43,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "yuanbei": {
+      "source": 5,
+      "active": 5,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "yuanfudao": {
+      "source": 12,
+      "active": 12,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "yuewen": {
+      "source": 22,
+      "active": 22,
+      "regex_commented": 0,
+      "attributed": 1
+    },
+    "yuketang": {
+      "source": 2,
+      "active": 2,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "yundaex": {
+      "source": 9,
+      "active": 9,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "yunfanjiasu": {
+      "source": 8,
+      "active": 8,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "yunlaopo": {
+      "source": 6,
+      "active": 6,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "yy": {
+      "source": 5,
+      "active": 5,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "z-library": {
+      "source": 48,
+      "active": 48,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "z3x-team": {
+      "source": 2,
+      "active": 2,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "zaobao": {
+      "source": 3,
+      "active": 3,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "zb": {
+      "source": 4,
+      "active": 4,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "zdns": {
+      "source": 12,
+      "active": 12,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "zee": {
+      "source": 22,
+      "active": 22,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "zeetv": {
+      "source": 9,
+      "active": 9,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "zendesk": {
+      "source": 6,
+      "active": 6,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "zeplin": {
+      "source": 2,
+      "active": 2,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "zhangtao": {
+      "source": 8,
+      "active": 8,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "zhihu": {
+      "source": 6,
+      "active": 6,
+      "regex_commented": 0,
+      "attributed": 2
+    },
+    "zhimeishe": {
+      "source": 5,
+      "active": 5,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "zhubajie": {
+      "source": 5,
+      "active": 5,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "ziroom": {
+      "source": 2,
+      "active": 2,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "zoho": {
+      "source": 13,
+      "active": 13,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "zoom": {
+      "source": 3,
+      "active": 3,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "zotero": {
+      "source": 1,
+      "active": 1,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "zscaler": {
+      "source": 17,
+      "active": 17,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "zte": {
+      "source": 7,
+      "active": 7,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "zto-express": {
+      "source": 13,
+      "active": 13,
+      "regex_commented": 0,
+      "attributed": 0
+    },
+    "zuoyebang": {
+      "source": 5,
+      "active": 5,
+      "regex_commented": 0,
+      "attributed": 1
+    },
+    "zynga": {
+      "source": 3,
+      "active": 3,
+      "regex_commented": 0,
+      "attributed": 0
+    }
+  }
+}
